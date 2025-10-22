@@ -1,0 +1,9414 @@
+
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/cartas/normal/del/
+
+Images/Coles/Actimel/cartas/normal/del/Abarda.jpg
+Images/Coles/Actimel/cartas/normal/del/Acluckor.jpg
+Images/Coles/Actimel/cartas/normal/del/Awiddell.jpg
+Images/Coles/Actimel/cartas/normal/del/Azov.jpg
+Images/Coles/Actimel/cartas/normal/del/Basto.jpg
+Images/Coles/Actimel/cartas/normal/del/Casei.jpg
+Images/Coles/Actimel/cartas/normal/del/Circox.jpg
+Images/Coles/Actimel/cartas/normal/del/Cito.jpg
+Images/Coles/Actimel/cartas/normal/del/Coltax.jpg
+Images/Coles/Actimel/cartas/normal/del/Ele.jpg
+Images/Coles/Actimel/cartas/normal/del/Fago.jpg
+Images/Coles/Actimel/cartas/normal/del/Ferox.jpg
+Images/Coles/Actimel/cartas/normal/del/Geno.jpg
+Images/Coles/Actimel/cartas/normal/del/Haka.jpg
+Images/Coles/Actimel/cartas/normal/del/Hefestos.jpg
+Images/Coles/Actimel/cartas/normal/del/Helenos.jpg
+Images/Coles/Actimel/cartas/normal/del/Hogen.jpg
+Images/Coles/Actimel/cartas/normal/del/Io.jpg
+Images/Coles/Actimel/cartas/normal/del/Kayomo.jpg
+Images/Coles/Actimel/cartas/normal/del/Khanosim.jpg
+Images/Coles/Actimel/cartas/normal/del/Konzo.jpg
+Images/Coles/Actimel/cartas/normal/del/Korthen.jpg
+Images/Coles/Actimel/cartas/normal/del/Linfo.jpg
+Images/Coles/Actimel/cartas/normal/del/Macro.jpg
+Images/Coles/Actimel/cartas/normal/del/Masto.jpg
+Images/Coles/Actimel/cartas/normal/del/Muno.jpg
+Images/Coles/Actimel/cartas/normal/del/Nitass.jpg
+Images/Coles/Actimel/cartas/normal/del/Piro.jpg
+Images/Coles/Actimel/cartas/normal/del/ReyAgua.jpg
+Images/Coles/Actimel/cartas/normal/del/ReyAire.jpg
+Images/Coles/Actimel/cartas/normal/del/ReyFuego.jpg
+Images/Coles/Actimel/cartas/normal/del/ReyPiedra.jpg
+Images/Coles/Actimel/cartas/normal/del/Silex.jpg
+Images/Coles/Actimel/cartas/normal/del/Teso.jpg
+Images/Coles/Actimel/cartas/normal/del/Tiro.jpg
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/cartas/normal/det/
+
+Images/Coles/Actimel/cartas/normal/det/Abarda.jpg
+Images/Coles/Actimel/cartas/normal/det/Acluckor.jpg
+Images/Coles/Actimel/cartas/normal/det/Awiddell.jpg
+Images/Coles/Actimel/cartas/normal/det/Azov.jpg
+Images/Coles/Actimel/cartas/normal/det/Basto.jpg
+Images/Coles/Actimel/cartas/normal/det/Casei.jpg
+Images/Coles/Actimel/cartas/normal/det/Circox.jpg
+Images/Coles/Actimel/cartas/normal/det/Cito.jpg
+Images/Coles/Actimel/cartas/normal/det/Coltax.jpg
+Images/Coles/Actimel/cartas/normal/det/Ele.jpg
+Images/Coles/Actimel/cartas/normal/det/Fago.jpg
+Images/Coles/Actimel/cartas/normal/det/Ferox.jpg
+Images/Coles/Actimel/cartas/normal/det/Geno.jpg
+Images/Coles/Actimel/cartas/normal/det/Haka.jpg
+Images/Coles/Actimel/cartas/normal/det/Hefestos.jpg
+Images/Coles/Actimel/cartas/normal/det/Helenos.jpg
+Images/Coles/Actimel/cartas/normal/det/Hogen.jpg
+Images/Coles/Actimel/cartas/normal/det/Io.jpg
+Images/Coles/Actimel/cartas/normal/det/Kayomo.jpg
+Images/Coles/Actimel/cartas/normal/det/Khanosim.jpg
+Images/Coles/Actimel/cartas/normal/det/Konzo.jpg
+Images/Coles/Actimel/cartas/normal/det/Korthen.jpg
+Images/Coles/Actimel/cartas/normal/det/Linfo.jpg
+Images/Coles/Actimel/cartas/normal/det/Macro.jpg
+Images/Coles/Actimel/cartas/normal/det/Masto.jpg
+Images/Coles/Actimel/cartas/normal/det/Muno.jpg
+Images/Coles/Actimel/cartas/normal/det/Nitass.jpg
+Images/Coles/Actimel/cartas/normal/det/Piro.jpg
+Images/Coles/Actimel/cartas/normal/det/ReyAgua.jpg
+Images/Coles/Actimel/cartas/normal/det/ReyAire.jpg
+Images/Coles/Actimel/cartas/normal/det/ReyFuego.jpg
+Images/Coles/Actimel/cartas/normal/det/ReyPiedra.jpg
+Images/Coles/Actimel/cartas/normal/det/Silex.jpg
+Images/Coles/Actimel/cartas/normal/det/Teso.jpg
+Images/Coles/Actimel/cartas/normal/det/Tiro.jpg
+              35 archivos      1.336.068 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/cartas/normal/det/thumbs
+
+11/01/2024  18:19    <DIR>          .
+11/01/2024  18:19    <DIR>          ..
+Abarda.jpg
+Acluckor.jpg
+Awiddell.jpg
+Azov.jpg
+Basto.jpg
+Casei.jpg
+Circox.jpg
+Cito.jpg
+Coltax.jpg
+Ele.jpg
+Fago.jpg
+Ferox.jpg
+Geno.jpg
+Haka.jpg
+Hefestos.jpg
+Helenos.jpg
+Hogen.jpg
+Io.jpg
+Kayomo.jpg
+Khanosim.jpg
+Konzo.jpg
+Korthen.jpg
+Linfo.jpg
+Macro.jpg
+Masto.jpg
+Muno.jpg
+Nitass.jpg
+Piro.jpg
+ReyAgua.jpg
+ReyAire.jpg
+ReyFuego.jpg
+ReyPiedra.jpg
+Silex.jpg
+Teso.jpg
+Tiro.jpg
+              35 archivos         94.159 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/cartas/plastica
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:19    <DIR>          ..
+11/01/2024  18:19    <DIR>          del
+11/01/2024  18:20    <DIR>          det
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/cartas/plastica/del
+
+11/01/2024  18:19    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Abarda.jpg
+Acluckor.jpg
+Awiddell.jpg
+Azov.jpg
+Basto.jpg
+Casei.jpg
+Circox.jpg
+Cito.jpg
+Coltax.jpg
+Ele.jpg
+Fago.jpg
+Ferox.jpg
+Geno.jpg
+Haka.jpg
+Hefestos.jpg
+Helenos.jpg
+Hogen.jpg
+Io.jpg
+Kayomo.jpg
+Khanosim.jpg
+Konzo.jpg
+Korthen.jpg
+Linfo.jpg
+Macro.jpg
+Masto.jpg
+Muno.jpg
+Nitass.jpg
+Piro.jpg
+ReyAgua.jpg
+ReyAire.jpg
+ReyFuego.jpg
+ReyPiedra.jpg
+Silex.jpg
+Teso.jpg
+11/01/2024  18:19    <DIR>          thumbs
+Tiro.jpg
+              35 archivos        978.646 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/cartas/plastica/del/thumbs
+
+11/01/2024  18:19    <DIR>          .
+11/01/2024  18:19    <DIR>          ..
+Abarda.jpg
+Acluckor.jpg
+Awiddell.jpg
+Azov.jpg
+Basto.jpg
+Casei.jpg
+Circox.jpg
+Cito.jpg
+Coltax.jpg
+Ele.jpg
+Fago.jpg
+Ferox.jpg
+Geno.jpg
+Haka.jpg
+Hefestos.jpg
+Helenos.jpg
+Hogen.jpg
+Io.jpg
+Kayomo.jpg
+Khanosim.jpg
+Konzo.jpg
+Korthen.jpg
+Linfo.jpg
+Macro.jpg
+Masto.jpg
+Muno.jpg
+Nitass.jpg
+Piro.jpg
+ReyAgua.jpg
+ReyAire.jpg
+ReyFuego.jpg
+ReyPiedra.jpg
+Silex.jpg
+Teso.jpg
+Tiro.jpg
+              35 archivos        127.116 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/cartas/plastica/det
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Abarda.jpg
+Acluckor.jpg
+Awiddell.jpg
+Azov.jpg
+Basto.jpg
+Casei.jpg
+Circox.jpg
+Cito.jpg
+Coltax.jpg
+Ele.jpg
+Fago.jpg
+Ferox.jpg
+Geno.jpg
+Haka.jpg
+Hefestos.jpg
+Helenos.jpg
+Hogen.jpg
+Io.jpg
+Kayomo.jpg
+Khanosim.jpg
+Konzo.jpg
+Korthen.jpg
+Linfo.jpg
+Macro.jpg
+Masto.jpg
+Muno.jpg
+Nitass.jpg
+Piro.jpg
+ReyAgua.jpg
+ReyAire.jpg
+ReyFuego.jpg
+ReyPiedra.jpg
+Silex.jpg
+Teso.jpg
+11/01/2024  18:19    <DIR>          thumbs
+Tiro.jpg
+              35 archivos      1.029.424 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/cartas/plastica/det/thumbs
+
+11/01/2024  18:19    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Abarda.jpg
+Acluckor.jpg
+Awiddell.jpg
+Azov.jpg
+Basto.jpg
+Casei.jpg
+Circox.jpg
+Cito.jpg
+Coltax.jpg
+Ele.jpg
+Fago.jpg
+Ferox.jpg
+Geno.jpg
+Haka.jpg
+Hefestos.jpg
+Helenos.jpg
+Hogen.jpg
+Io.jpg
+Kayomo.jpg
+Khanosim.jpg
+Konzo.jpg
+Korthen.jpg
+Linfo.jpg
+Macro.jpg
+Masto.jpg
+Muno.jpg
+Nitass.jpg
+Piro.jpg
+ReyAgua.jpg
+ReyAire.jpg
+ReyFuego.jpg
+ReyPiedra.jpg
+Silex.jpg
+Teso.jpg
+Tiro.jpg
+              35 archivos        129.200 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/cartas/plastica/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Abarda.jpg
+Acluckor.jpg
+Awiddell.jpg
+Azov.jpg
+Basto.jpg
+Casei.jpg
+Circox.jpg
+Cito.jpg
+Coltax.jpg
+Ele.jpg
+Fago.jpg
+Ferox.jpg
+Geno.jpg
+Haka.jpg
+Hefestos.jpg
+Helenos.jpg
+Hogen.jpg
+Io.jpg
+Kayomo.jpg
+Khanosim.jpg
+Konzo.jpg
+Korthen.jpg
+Linfo.jpg
+Macro.jpg
+Masto.jpg
+Muno.jpg
+Nitass.jpg
+Piro.jpg
+ReyAgua.jpg
+ReyAire.jpg
+ReyFuego.jpg
+ReyPiedra.jpg
+Silex.jpg
+Teso.jpg
+Tiro.jpg
+              35 archivos         77.455 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Abarda.jpg
+Acluckor.jpg
+Awiddell.jpg
+Azov.jpg
+Basto.jpg
+Casei.jpg
+Circox.jpg
+Cito.jpg
+Coltax.jpg
+Ele.jpg
+Fago.jpg
+Ferox.jpg
+Geno.jpg
+Haka.jpg
+Hefestos.jpg
+Helenos.jpg
+Hogen.jpg
+Io.jpg
+Kayomo.jpg
+Khanosim.jpg
+Konzo.jpg
+korthen.jpg
+Linfo.jpg
+Macro.jpg
+Masto.jpg
+Muno.jpg
+Nitass.jpg
+Piro.jpg
+ReyAgua.jpg
+ReyAire.jpg
+ReyFuego.jpg
+ReyPiedra.jpg
+Silex.jpg
+Teso.jpg
+11/01/2024  18:20    <DIR>          thumbs
+Tiro.jpg
+              35 archivos        947.076 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/fotos/thumbs
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Abarda.jpg
+Acluckor.jpg
+Awiddell.jpg
+Azov.jpg
+Basto.jpg
+Casei.jpg
+Circox.jpg
+Cito.jpg
+Coltax.jpg
+Ele.jpg
+Fago.jpg
+Ferox.jpg
+Geno.jpg
+Haka.jpg
+Hefestos.jpg
+Helenos.jpg
+Hogen.jpg
+Io.jpg
+Kayomo.jpg
+Khanosim.jpg
+Konzo.jpg
+korthen.jpg
+Linfo.jpg
+Macro.jpg
+Masto.jpg
+Muno.jpg
+Nitass.jpg
+Piro.jpg
+ReyAgua.jpg
+ReyAire.jpg
+ReyFuego.jpg
+ReyPiedra.jpg
+Silex.jpg
+Teso.jpg
+Tiro.jpg
+              35 archivos        140.551 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Actimel/iconos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Abarda.jpg
+Acluckor.jpg
+Awiddell.jpg
+Azov.jpg
+Basto.jpg
+Casei.jpg
+Circox.jpg
+Cito.jpg
+Coltax.jpg
+Ele.jpg
+Fago.jpg
+Ferox.jpg
+Geno.jpg
+Haka.jpg
+Hefestos.jpg
+Helenos.jpg
+Hogen.jpg
+Io.jpg
+Kayomo.jpg
+Khanosim.jpg
+Konzo.jpg
+korthen.jpg
+Linfo.jpg
+Macro.jpg
+Masto.jpg
+Muno.jpg
+Nitass.jpg
+Piro.jpg
+ReyAgua.jpg
+ReyAire.jpg
+ReyFuego.jpg
+ReyPiedra.jpg
+Silex.jpg
+Teso.jpg
+Tiro.jpg
+              35 archivos        140.551 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/AngryBirds
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/AngryBirds/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+11/01/2024  18:20    <DIR>          thumbs
+              12 archivos        380.258 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/AngryBirds/fotos/thumbs
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+              12 archivos        133.039 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Artiach
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Artiach/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+iman3D_01.jpg
+iman3D_02.jpg
+iman3D_03.jpg
+iman3D_04.jpg
+iman3D_05.jpg
+iman3D_06.jpg
+iman3D_07.jpg
+iman3D_08.jpg
+iman3D_09.jpg
+iman3D_10.jpg
+iman3D_11.jpg
+tattoo_01.jpg
+tattoo_02.jpg
+tattoo_03.jpg
+tattoo_04.jpg
+tattoo_05.jpg
+tattoo_06.jpg
+tattoo_07.jpg
+tattoo_08.jpg
+tattoo_09.jpg
+tattoo_10.jpg
+11/01/2024  18:20    <DIR>          thumbs
+              21 archivos        486.651 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Artiach/fotos/thumbs
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+iman3D_01.jpg
+iman3D_02.jpg
+iman3D_03.jpg
+iman3D_04.jpg
+iman3D_05.jpg
+iman3D_06.jpg
+iman3D_07.jpg
+iman3D_08.jpg
+iman3D_09.jpg
+iman3D_10.jpg
+iman3D_11.jpg
+tattoo_01.jpg
+tattoo_02.jpg
+tattoo_03.jpg
+tattoo_04.jpg
+tattoo_05.jpg
+tattoo_06.jpg
+tattoo_07.jpg
+tattoo_08.jpg
+tattoo_09.jpg
+tattoo_10.jpg
+              21 archivos        127.226 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Bobesponja
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+x_cole.jpg
+x_rompecabezas.jpg
+               2 archivos        321.087 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Bobesponja/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+arenita.jpg
+bobesponja1.jpg
+bobesponja2.jpg
+calamardo.jpg
+cangrejo.jpg
+gary.jpg
+patricio.jpg
+pieza6.jpg
+placton.jpg
+              54 archivos      1.622.664 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Cars
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Cars/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+099.jpg
+100.jpg
+101.jpg
+102.jpg
+103.jpg
+104.jpg
+105.jpg
+106.jpg
+107.jpg
+108.jpg
+             108 archivos      4.226.233 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Cars/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+01p.jpg
+02.jpg
+02p.jpg
+03.jpg
+03p.jpg
+04.jpg
+04p.jpg
+05.jpg
+05p.jpg
+06.jpg
+06p.jpg
+07.jpg
+07p.jpg
+08.jpg
+08p.jpg
+09.jpg
+09p.jpg
+10.jpg
+10p.jpg
+11.jpg
+11p.jpg
+12.jpg
+12p.jpg
+13.jpg
+13p.jpg
+14.jpg
+14p.jpg
+15.jpg
+15p.jpg
+16.jpg
+16p.jpg
+17.jpg
+17p.jpg
+18.jpg
+18p.jpg
+19.jpg
+19p.jpg
+              38 archivos      1.324.968 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          Chapas
+11/01/2024  18:20    <DIR>          fotos
+11/01/2024  18:20    <DIR>          Tapones
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          Alemania
+11/01/2024  18:20    <DIR>          Argentina
+11/01/2024  18:20    <DIR>          Australia
+11/01/2024  18:20    <DIR>          Belgica
+11/01/2024  18:20    <DIR>          Brasil
+11/01/2024  18:20    <DIR>          Colombia
+11/01/2024  18:20    <DIR>          Desconocido
+11/01/2024  18:20    <DIR>          Dinamarca
+11/01/2024  18:20    <DIR>          Escocia
+11/01/2024  18:20    <DIR>          Espa�a
+11/01/2024  18:20    <DIR>          Francia
+11/01/2024  18:20    <DIR>          Inglaterra
+11/01/2024  18:20    <DIR>          Irlanda
+11/01/2024  18:20    <DIR>          Islandia
+11/01/2024  18:20    <DIR>          Italia
+11/01/2024  18:20    <DIR>          Japon
+11/01/2024  18:20    <DIR>          Mexico
+11/01/2024  18:20    <DIR>          PaisesBajos
+11/01/2024  18:20    <DIR>          Peru
+11/01/2024  18:20    <DIR>          Polonia
+11/01/2024  18:20    <DIR>          Portugal
+11/01/2024  18:20    <DIR>          RepCheca
+11/01/2024  18:20    <DIR>          RepDominicana
+11/01/2024  18:20    <DIR>          Rusia
+11/01/2024  18:20    <DIR>          Tanzania
+11/01/2024  18:20    <DIR>          USA
+11/01/2024  18:20    <DIR>          Venezuela
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Alemania
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_ALE_0001.jpg
+C_ALE_0002.jpg
+C_ALE_0003.jpg
+C_ALE_0004.jpg
+C_ALE_0005.jpg
+C_ALE_0006.jpg
+C_ALE_0007.jpg
+C_ALE_0008.jpg
+C_ALE_0009.jpg
+C_ALE_0010.jpg
+C_ALE_0011.jpg
+C_ALE_0012.jpg
+C_ALE_0013.jpg
+C_ALE_0014.jpg
+C_ALE_0015.jpg
+C_ALE_0016.jpg
+C_ALE_0017.jpg
+C_ALE_0018.jpg
+C_ALE_0019.jpg
+C_ALE_0020.jpg
+C_ALE_0021.jpg
+C_ALE_0022.jpg
+C_ALE_0023.jpg
+C_ALE_0024.jpg
+C_ALE_0025.jpg
+C_ALE_0026.jpg
+C_ALE_0027.jpg
+C_ALE_0028.jpg
+C_ALE_0029.jpg
+C_ALE_0030.jpg
+C_ALE_0031.jpg
+C_ALE_0032.jpg
+C_ALE_0033.jpg
+C_ALE_0034.jpg
+C_ALE_0035.jpg
+C_ALE_0036.jpg
+C_ALE_0037.jpg
+C_ALE_0038.jpg
+C_ALE_0039.jpg
+C_ALE_0040.jpg
+C_ALE_0041.jpg
+C_ALE_0042.jpg
+C_ALE_0043.jpg
+C_ALE_0044.jpg
+C_ALE_0045.jpg
+C_ALE_0046.jpg
+C_ALE_0047.jpg
+C_ALE_0048.jpg
+              48 archivos      3.971.556 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Argentina
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_ARG_0001.jpg
+C_ARG_0002.jpg
+C_ARG_0003.jpg
+C_ARG_0004.jpg
+C_ARG_0005.jpg
+C_ARG_0006.jpg
+C_ARG_0007.jpg
+C_ARG_0008.jpg
+C_ARG_0009.jpg
+C_ARG_0010.jpg
+C_ARG_0011.jpg
+C_ARG_0012.jpg
+C_ARG_0013.jpg
+              13 archivos        239.788 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Australia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_AUS_0001.jpg
+               1 archivos         16.034 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Belgica
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_BEL_0001.jpg
+C_BEL_0002.jpg
+C_BEL_0003.jpg
+C_BEL_0004.jpg
+C_BEL_0005.jpg
+C_BEL_0006.jpg
+C_BEL_0007.jpg
+C_BEL_0008.jpg
+C_BEL_0009.jpg
+C_BEL_0010.jpg
+C_BEL_0011.jpg
+C_BEL_0012.jpg
+C_BEL_0013.jpg
+C_BEL_0014.jpg
+C_BEL_0015.jpg
+C_BEL_0016.jpg
+C_BEL_0017.jpg
+C_BEL_0018.jpg
+C_BEL_0019.jpg
+C_BEL_0020.jpg
+C_BEL_0021.jpg
+C_BEL_0022.jpg
+C_BEL_0023.jpg
+C_BEL_0024.jpg
+              24 archivos        392.838 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Brasil
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_BRA_0001.jpg
+C_BRA_0002.jpg
+               2 archivos         36.832 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Colombia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_COL_0001.jpg
+C_COL_0002.jpg
+C_COL_0003.jpg
+C_COL_0004.jpg
+               4 archivos         69.209 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Desconocido
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_DES_0001.jpg
+C_DES_0002.jpg
+C_DES_0003.jpg
+C_DES_0004.jpg
+C_DES_0005.jpg
+               5 archivos        104.718 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Dinamarca
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_DIN_0001.jpg
+C_DIN_0002.jpg
+C_DIN_0003.jpg
+               3 archivos         49.663 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Escocia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_ESC_0001.jpg
+C_ESC_0002.jpg
+               2 archivos         46.126 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Espa�a
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_ESP_0001.jpg
+C_ESP_0002.jpg
+C_ESP_0003.jpg
+C_ESP_0004.jpg
+C_ESP_0005.jpg
+C_ESP_0006.jpg
+C_ESP_0007.jpg
+C_ESP_0008.jpg
+C_ESP_0009.jpg
+C_ESP_0010.jpg
+C_ESP_0011.jpg
+C_ESP_0012.jpg
+C_ESP_0013.jpg
+C_ESP_0014.jpg
+C_ESP_0015.jpg
+C_ESP_0016.jpg
+C_ESP_0017.jpg
+C_ESP_0018.jpg
+C_ESP_0019.jpg
+C_ESP_0020.jpg
+C_ESP_0021.jpg
+C_ESP_0022.jpg
+C_ESP_0023.jpg
+C_ESP_0024.jpg
+C_ESP_0025.jpg
+C_ESP_0026.jpg
+C_ESP_0027.jpg
+C_ESP_0028.jpg
+C_ESP_0029.jpg
+C_ESP_0030.jpg
+C_ESP_0031.jpg
+C_ESP_0032.jpg
+C_ESP_0033.jpg
+C_ESP_0034.jpg
+C_ESP_0035.jpg
+C_ESP_0036.jpg
+C_ESP_0037.jpg
+C_ESP_0038.jpg
+C_ESP_0039.jpg
+C_ESP_0040.jpg
+C_ESP_0041.jpg
+C_ESP_0042.jpg
+C_ESP_0043.jpg
+C_ESP_0044.jpg
+C_ESP_0045.jpg
+C_ESP_0046.jpg
+C_ESP_0047.jpg
+C_ESP_0048.jpg
+C_ESP_0049.jpg
+C_ESP_0050.jpg
+C_ESP_0051.jpg
+C_ESP_0052.jpg
+C_ESP_0053.jpg
+C_ESP_0054.jpg
+C_ESP_0055.jpg
+C_ESP_0056.jpg
+C_ESP_0057.jpg
+C_ESP_0058.jpg
+C_ESP_0059.jpg
+C_ESP_0060.jpg
+C_ESP_0061.jpg
+C_ESP_0062.jpg
+C_ESP_0063.jpg
+C_ESP_0064.jpg
+C_ESP_0065.jpg
+C_ESP_0066.jpg
+C_ESP_0067.jpg
+C_ESP_0068.jpg
+C_ESP_0069.jpg
+C_ESP_0201.jpg
+C_ESP_0202.jpg
+C_ESP_0203.jpg
+C_ESP_0204.jpg
+C_ESP_0205.jpg
+C_ESP_0206.jpg
+C_ESP_0207.jpg
+C_ESP_0208.jpg
+C_ESP_0209.jpg
+C_ESP_0210.jpg
+C_ESP_0211.jpg
+C_ESP_0212.jpg
+C_ESP_0213.jpg
+C_ESP_0214.jpg
+C_ESP_0215.jpg
+C_ESP_0216.jpg
+C_ESP_0217.jpg
+C_ESP_0218.jpg
+C_ESP_0219.jpg
+C_ESP_0220.jpg
+C_ESP_0221.jpg
+C_ESP_0222.jpg
+C_ESP_0223.jpg
+C_ESP_0224.jpg
+C_ESP_0225.jpg
+C_ESP_0226.jpg
+C_ESP_0227.jpg
+C_ESP_0228.jpg
+C_ESP_0229.jpg
+C_ESP_0230.jpg
+C_ESP_0231.jpg
+C_ESP_0232.jpg
+C_ESP_0233.jpg
+C_ESP_0234.jpg
+C_ESP_0235.jpg
+C_ESP_0236.jpg
+C_ESP_0237.jpg
+C_ESP_0238.jpg
+C_ESP_0239.jpg
+C_ESP_0240.jpg
+C_ESP_0241.jpg
+C_ESP_0242.jpg
+C_ESP_0243.jpg
+C_ESP_0244.jpg
+C_ESP_0245.jpg
+C_ESP_0246.jpg
+C_ESP_0247.jpg
+C_ESP_0248.jpg
+C_ESP_0249.jpg
+C_ESP_0250.jpg
+C_ESP_0251.jpg
+C_ESP_0252.jpg
+C_ESP_0401.jpg
+C_ESP_0402.jpg
+C_ESP_0403.jpg
+C_ESP_0404.jpg
+C_ESP_0405.jpg
+C_ESP_0406.jpg
+C_ESP_0407.jpg
+C_ESP_0408.jpg
+C_ESP_0409.jpg
+C_ESP_0410.jpg
+C_ESP_0411.jpg
+C_ESP_0412.jpg
+C_ESP_0413.jpg
+C_ESP_0414.jpg
+C_ESP_0415.jpg
+C_ESP_0416.jpg
+C_ESP_0417.jpg
+C_ESP_0418.jpg
+             139 archivos     16.371.794 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Francia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_FRA_0001.jpg
+C_FRA_0002.jpg
+C_FRA_0003.jpg
+C_FRA_0004.jpg
+C_FRA_0005.jpg
+C_FRA_0006.jpg
+C_FRA_0007.jpg
+C_FRA_0008.jpg
+C_FRA_0009.jpg
+C_FRA_0010.jpg
+C_FRA_0201.jpg
+              11 archivos        279.752 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Inglaterra
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_ING_0001.jpg
+C_ING_0002.jpg
+C_ING_0003.jpg
+C_ING_0004.jpg
+C_ING_0005.jpg
+C_ING_0006.jpg
+C_ING_0007.jpg
+C_ING_0201.jpg
+C_ING_0202.jpg
+C_ING_0203.jpg
+C_ING_0204.jpg
+              11 archivos        211.632 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Irlanda
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_IRL_0001.jpg
+C_IRL_0002.jpg
+C_IRL_0003.jpg
+C_IRL_0004.jpg
+C_IRL_0201.jpg
+               5 archivos         85.731 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Islandia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_ISL_0001.jpg
+               1 archivos         21.310 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Italia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_ITA_0001.jpg
+C_ITA_0002.jpg
+C_ITA_0003.jpg
+C_ITA_0401.jpg
+               4 archivos         75.068 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Japon
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_JAP_0001.jpg
+C_JAP_0002.jpg
+C_JAP_0003.jpg
+C_JAP_0004.jpg
+               4 archivos         77.246 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Mexico
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_MEX_0001.jpg
+C_MEX_0002.jpg
+C_MEX_0003.jpg
+C_MEX_0004.jpg
+C_MEX_0005.jpg
+C_MEX_0006.jpg
+C_MEX_0007.jpg
+C_MEX_0008.jpg
+               8 archivos        141.863 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/PaisesBajos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_PAI_0001.jpg
+C_PAI_0002.jpg
+C_PAI_0003.jpg
+C_PAI_0004.jpg
+C_PAI_0005.jpg
+C_PAI_0006.jpg
+C_PAI_0007.jpg
+C_PAI_0008.jpg
+C_PAI_0009.jpg
+               9 archivos        184.210 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Peru
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_PER_0001.jpg
+C_PER_0002.jpg
+               2 archivos         45.915 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Polonia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_POL_0001.jpg
+C_POL_0002.jpg
+C_POL_0003.jpg
+C_POL_0004.jpg
+C_POL_0005.jpg
+C_POL_0006.jpg
+C_POL_0007.jpg
+C_POL_0008.jpg
+C_POL_0009.jpg
+C_POL_0010.jpg
+C_POL_0011.jpg
+C_POL_0012.jpg
+C_POL_0013.jpg
+C_POL_0014.jpg
+C_POL_0015.jpg
+C_POL_0016.jpg
+C_POL_0017.jpg
+C_POL_0018.jpg
+C_POL_0019.jpg
+              19 archivos      3.591.767 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Portugal
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_POR_0001.jpg
+C_POR_0002.jpg
+C_POR_0003.jpg
+C_POR_0004.jpg
+C_POR_0005.jpg
+C_POR_0006.jpg
+C_POR_0007.jpg
+C_POR_0008.jpg
+               8 archivos        144.920 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/RepCheca
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_RCH_0001.jpg
+C_RCH_0002.jpg
+C_RCH_0003.jpg
+C_RCH_0004.jpg
+C_RCH_0005.jpg
+C_RCH_0006.jpg
+C_RCH_0007.jpg
+C_RCH_0008.jpg
+C_RCH_0009.jpg
+C_RCH_0010.jpg
+C_RCH_0011.jpg
+C_RCH_0012.jpg
+C_RCH_0013.jpg
+C_RCH_0014.jpg
+C_RCH_0015.jpg
+C_RCH_0016.jpg
+C_RCH_0017.jpg
+C_RCH_0018.jpg
+C_RCH_0019.jpg
+C_RCH_0020.jpg
+C_RCH_0021.jpg
+C_RCH_0022.jpg
+C_RCH_0023.jpg
+C_RCH_0024.jpg
+C_RCH_0025.jpg
+C_RCH_0026.jpg
+C_RCH_0027.jpg
+C_RCH_0028.jpg
+C_RCH_0029.jpg
+C_RCH_0030.jpg
+C_RCH_0031.jpg
+C_RCH_0032.jpg
+C_RCH_0033.jpg
+C_RCH_0034.jpg
+C_RCH_0035.jpg
+C_RCH_0036.jpg
+C_RCH_0037.jpg
+C_RCH_0038.jpg
+C_RCH_0039.jpg
+C_RCH_0040.jpg
+C_RCH_0041.jpg
+C_RCH_0042.jpg
+C_RCH_0043.jpg
+C_RCH_0044.jpg
+C_RCH_0045.jpg
+C_RCH_0046.jpg
+C_RCH_0047.jpg
+C_RCH_0048.jpg
+C_RCH_0049.jpg
+              49 archivos        953.092 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/RepDominicana
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_RDO_0001.jpg
+               1 archivos         14.022 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Rusia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_RUS_0001.jpg
+               1 archivos         21.737 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Tanzania
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_TZN_0001.jpg
+               1 archivos         16.442 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/USA
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_USA_0001.jpg
+C_USA_0002.jpg
+C_USA_0003.jpg
+C_USA_0004.jpg
+C_USA_0005.jpg
+C_USA_0006.jpg
+C_USA_0007.jpg
+C_USA_0008.jpg
+C_USA_0009.jpg
+C_USA_0010.jpg
+              10 archivos        188.227 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Chapas/Venezuela
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+C_VEN_0001.jpg
+               1 archivos         24.928 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+P_CAV_0001.jpg
+P_CAV_0002.jpg
+T_AGU_0009.jpg
+T_AGU_0010.jpg
+T_AGU_0011.jpg
+T_AGU_0012.jpg
+T_AGU_0013.jpg
+T_AGU_0014.jpg
+T_CVZ_0005.jpg
+T_CVZ_0006.jpg
+T_CVZ_0007.jpg
+T_CVZ_0008.jpg
+T_CVZ_0009.jpg
+T_CVZ_0010.jpg
+T_CVZ_0011.jpg
+T_CVZ_0012.jpg
+T_CVZ_0013.jpg
+T_CVZ_0014.jpg
+T_CVZ_0015.jpg
+T_LAC_0001.jpg
+T_LAC_0002.jpg
+T_LAC_0003.jpg
+T_LAC_0004.jpg
+T_LIC_0001.jpg
+T_LIC_0002.jpg
+T_LIC_0003.jpg
+T_LIC_0004.jpg
+T_LIC_0005.jpg
+T_LIC_0006.jpg
+T_LIC_0007.jpg
+T_LIC_0008.jpg
+T_LIC_0009.jpg
+T_LIC_0010.jpg
+T_LIC_0011.jpg
+T_LIC_0012.jpg
+T_LIC_0013.jpg
+T_LIC_0014.jpg
+T_LIC_0015.jpg
+T_LIC_0016.jpg
+T_LIC_0017.jpg
+T_LIC_0018.jpg
+T_LIC_0019.jpg
+T_LIC_0020.jpg
+T_LIC_0021.jpg
+T_LIC_0022.jpg
+T_LIC_0023.jpg
+T_LIC_0024.jpg
+T_LIC_0025.jpg
+T_LIC_0026.jpg
+T_LIC_0027.jpg
+T_LIC_0028.jpg
+T_LIC_0029.jpg
+T_LIC_0030.jpg
+T_LIC_0031.jpg
+T_LIC_0032.jpg
+T_LIC_0033.jpg
+T_LIC_0034.jpg
+T_OTR_0001.jpg
+T_OTR_0002.jpg
+T_OTR_0003.jpg
+T_OTR_0004.jpg
+T_OTR_0005.jpg
+T_OTR_0006.jpg
+T_REF_0001.jpg
+T_REF_0002.jpg
+T_REF_0003.jpg
+T_REF_0004.jpg
+T_REF_0005.jpg
+T_REF_0006.jpg
+T_REF_0007.jpg
+T_REF_0008.jpg
+T_REF_0009.jpg
+T_REF_0010.jpg
+T_REF_0011.jpg
+T_REF_0012.jpg
+T_REF_0013.jpg
+T_REF_0014.jpg
+T_REF_0015.jpg
+T_REF_0016.jpg
+T_REF_0017.jpg
+T_REF_0018.jpg
+T_REF_0019.jpg
+T_REF_0020.jpg
+T_REF_0021.jpg
+T_REF_0022.jpg
+T_REF_0023.jpg
+T_REF_0024.jpg
+T_REF_0025.jpg
+T_REF_0026.jpg
+T_REF_0027.jpg
+T_REF_0028.jpg
+T_REF_0029.jpg
+T_REF_0030.jpg
+T_REF_0031.jpg
+T_REF_0032.jpg
+T_REF_0033.jpg
+T_REF_0034.jpg
+T_REF_0035.jpg
+T_REF_0036.jpg
+T_REF_0037.jpg
+T_REF_0038.jpg
+T_REF_0039.jpg
+T_REF_0040.jpg
+T_REF_0041.jpg
+T_REF_0042.jpg
+T_REF_0043.jpg
+T_REF_0044.jpg
+T_REF_0045.jpg
+T_REF_0046.jpg
+T_REF_0047.jpg
+T_REF_0048.jpg
+T_REF_0049.jpg
+T_REF_0050.jpg
+T_REF_0051.jpg
+T_REF_0052.jpg
+T_REF_0053.jpg
+T_REF_0054.jpg
+T_REF_0055.jpg
+T_REF_0056.jpg
+T_REF_0057.jpg
+T_REF_0058.jpg
+T_REF_0059.jpg
+T_REF_0060.jpg
+T_REF_0061.jpg
+T_REF_0062.jpg
+T_REF_0063.jpg
+T_REF_0064.jpg
+T_REF_0065.jpg
+T_REF_0066.jpg
+T_REF_0067.jpg
+T_REF_0068.jpg
+T_REF_0069.jpg
+T_REF_0070.jpg
+T_REF_0071.jpg
+T_REF_0072.jpg
+T_REF_0073.jpg
+T_REF_0074.jpg
+T_REF_0075.jpg
+T_REF_0076.jpg
+T_REF_0077.jpg
+T_REF_0078.jpg
+T_REF_0079.jpg
+T_REF_0080.jpg
+T_REF_0081.jpg
+T_TES_0001.jpg
+T_TES_0002.jpg
+T_ZUM_0001.jpg
+T_ZUM_0002.jpg
+T_ZUM_0003.jpg
+T_ZUM_0004.jpg
+T_ZUM_0005.jpg
+T_ZUM_0006.jpg
+T_ZUM_0007.jpg
+T_ZUM_0008.jpg
+T_ZUM_0009.jpg
+T_ZUM_0010.jpg
+T_ZUM_0011.jpg
+T_ZUM_0012.jpg
+T_ZUM_0013.jpg
+T_ZUM_0014.jpg
+T_ZUM_0015.jpg
+T_ZUM_0016.jpg
+T_ZUM_0017.jpg
+T_ZUM_0018.jpg
+T_ZUM_0019.jpg
+T_ZUM_0020.jpg
+             166 archivos     17.600.878 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Tapones
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          Colombia
+11/01/2024  18:20    <DIR>          Espa�a
+11/01/2024  18:20    <DIR>          Francia
+11/01/2024  18:20    <DIR>          Portugal
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Tapones/Colombia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Tapones/Espa�a
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+T_AGU_0001.jpg
+T_AGU_0002.jpg
+T_AGU_0003.jpg
+T_AGU_0004.jpg
+T_AGU_0005.jpg
+T_AGU_0006.jpg
+T_AGU_0007.jpg
+T_CVZ_0001.jpg
+T_CVZ_0002.jpg
+T_CVZ_0003.jpg
+T_CVZ_0004.jpg
+              11 archivos      1.015.624 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Tapones/Francia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+T_AGU_0008.jpg
+               1 archivos        124.398 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ChapasTapones/Tapones/Portugal
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ClashHeroes
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+x_cole.jpg
+               1 archivos         48.346 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ClashHeroes/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+academy-djinn.jpg
+academy-fenix.jpg
+academy-mago.jpg
+academy-nadia.jpg
+academy-rakshasa.jpg
+academy-titan.jpg
+haven-angel.jpg
+haven-caballero.jpg
+haven-godric.jpg
+haven-grifo.jpg
+haven-guardian.jpg
+haven-sacerdotisa.jpg
+inferno-aidan.jpg
+inferno-brujo.jpg
+inferno-caballo.jpg
+inferno-diablo.jpg
+inferno-senorabismo.jpg
+inferno-succubus.jpg
+necropolis-caballero.jpg
+necropolis-dragon.jpg
+necropolis-espectro.jpg
+necropolis-fantasma.jpg
+necropolis-fiona.jpg
+necropolis-vampiro.jpg
+silvan-anwen.jpg
+silvan-ciervoelfico.jpg
+silvan-dragon.jpg
+silvan-druida.jpg
+silvan-treant.jpg
+silvan-unicornio.jpg
+              30 archivos        831.365 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/ClashHeroes/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+academy-canica.jpg
+academy-djinn.jpg
+academy-fenix.jpg
+academy-mago.jpg
+academy-nadia.jpg
+academy-rakshasa.jpg
+academy-titan.jpg
+haven-angel.jpg
+haven-caballero.jpg
+haven-canica.jpg
+haven-godric.jpg
+haven-grifo.jpg
+haven-guardian.jpg
+haven-sacerdotisa.jpg
+inferno-aidan.jpg
+inferno-brujo.jpg
+inferno-caballo.jpg
+inferno-canica.jpg
+inferno-diablo.jpg
+inferno-senorabismo.jpg
+inferno-succubus.jpg
+necropolis-caballero.jpg
+necropolis-canica.jpg
+necropolis-dragon.jpg
+necropolis-espectro.jpg
+necropolis-fantasma.jpg
+necropolis-fiona.jpg
+necropolis-vampiro.jpg
+silvan-anwen.jpg
+silvan-canica.jpg
+silvan-ciervoelfico.jpg
+silvan-dragon.jpg
+silvan-druida.jpg
+silvan-treant.jpg
+silvan-unicornio.jpg
+              35 archivos        810.627 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dinofroz
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+x_cole.jpg
+               1 archivos         31.288 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dinofroz/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01_delante.jpg
+01_detras.jpg
+02_delante.jpg
+02_detras.jpg
+03_delante.jpg
+03_detras.jpg
+04_delante.jpg
+04_detras.jpg
+05_delante.jpg
+05_detras.jpg
+06_delante.jpg
+06_detras.jpg
+07_delante.jpg
+07_detras.jpg
+08_delante.jpg
+08_detras.jpg
+09_delante.jpg
+09_detras.jpg
+10_delante.jpg
+10_detras.jpg
+11_delante.jpg
+11_detras.jpg
+12_delante.jpg
+12_detras.jpg
+13_delante.jpg
+13_detras.jpg
+14_delante.jpg
+14_detras.jpg
+15_delante.jpg
+15_detras.jpg
+16_delante.jpg
+16_detras.jpg
+17_delante.jpg
+17_detras.jpg
+18_delante.jpg
+18_detras.jpg
+19_delante.jpg
+19_detras.jpg
+20_delante.jpg
+20_detras.jpg
+21_delante.jpg
+21_detras.jpg
+22_delante.jpg
+22_detras.jpg
+23_delante.jpg
+23_detras.jpg
+24_delante.jpg
+24_detras.jpg
+25_delante.jpg
+25_detras.jpg
+26_delante.jpg
+26_detras.jpg
+27_delante.jpg
+27_detras.jpg
+28_delante.jpg
+28_detras.jpg
+29_delante.jpg
+29_detras.jpg
+30_delante.jpg
+30_detras.jpg
+              60 archivos      2.251.811 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dinofroz/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+              30 archivos        959.291 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/DinofrozMini
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+11/01/2024  18:20    <DIR>          iconos
+11/01/2024  18:20    <DIR>          Peonzas
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/DinofrozMini/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+27.jpg
+               2 archivos         63.434 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/DinofrozMini/iconos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+27.jpg
+               2 archivos         14.608 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/DinofrozMini/Peonzas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01_02_a.jpg
+01_02_b.jpg
+27_28_a.jpg
+27_28_b.jpg
+               4 archivos        160.891 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dinosaurking
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+reglas.jpg
+reglas1.jpg
+reglas2.jpg
+x_cole.jpg
+               4 archivos        161.432 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dinosaurking/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+              48 archivos      1.802.847 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dinosaurking/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+              48 archivos      1.638.797 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dinosaurus
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+x_cole.jpg
+               1 archivos         14.502 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dinosaurus/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+1_01.jpg
+1_02.jpg
+1_03.jpg
+1_04.jpg
+1_05.jpg
+1_06.jpg
+1_07.jpg
+1_08.jpg
+1_09.jpg
+1_10.jpg
+1_11.jpg
+1_12.jpg
+1_13.jpg
+1_14.jpg
+1_15.jpg
+1_16.jpg
+1_17.jpg
+1_18.jpg
+1_19.jpg
+1_20.jpg
+1_21.jpg
+1_22.jpg
+2_01.jpg
+2_02.jpg
+2_03.jpg
+2_04.jpg
+2_05.jpg
+2_06.jpg
+2_07.jpg
+2_08.jpg
+2_09.jpg
+2_10.jpg
+2_11.jpg
+2_12.jpg
+2_13.jpg
+2_14.jpg
+              36 archivos      1.959.317 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dokyo
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+x_cole.jpg
+x_cole2.jpg
+               2 archivos         78.820 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dokyo/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          se
+11/01/2024  18:20    <DIR>          ts
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dokyo/fotos/se
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+              30 archivos        719.731 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dokyo/fotos/ts
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+              10 archivos        337.088 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Doraemon
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+x_cole.jpg
+               1 archivos         20.488 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Doraemon/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+doraemon_depie.jpg
+doraemon_sentado.jpg
+dorami.jpg
+gigante.jpg
+mama_nobita.jpg
+nobita.jpg
+papa_nobita.jpg
+shizuca.jpg
+tsuneo.jpg
+               9 archivos        220.270 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dragones
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          cromos
+11/01/2024  18:20    <DIR>          fotos
+x_cole.jpg
+               1 archivos         43.491 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dragones/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+50.jpg
+51.jpg
+52.jpg
+53.jpg
+54.jpg
+55.jpg
+56.jpg
+57.jpg
+58.jpg
+59.jpg
+60.jpg
+61.jpg
+62.jpg
+              62 archivos      2.165.317 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dragones/cromos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+g_anemo.jpg
+g_celerum.jpg
+g_ciclonus.jpg
+g_colosum.jpg
+g_eolum.jpg
+g_fogum.jpg
+g_gelum.jpg
+g_gelus.jpg
+g_hidrogum.jpg
+g_hielum.jpg
+g_humtum.jpg
+g_hurco.jpg
+g_ircus.jpg
+g_master.jpg
+g_megamaster.jpg
+g_minum.jpg
+g_oclum.jpg
+g_piros.jpg
+g_reptor.jpg
+g_scalo.jpg
+g_scorus.jpg
+g_spinum.jpg
+g_spirit.jpg
+g_tectom.jpg
+g_tellus.jpg
+g_terram.jpg
+g_testum.jpg
+g_tornatus.jpg
+g_tornum.jpg
+g_ventum.jpg
+              30 archivos      1.355.147 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dragones/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+gema_amarilla.jpg
+gema_azul.jpg
+gema_morada.jpg
+gema_negra.jpg
+gema_roja.jpg
+gema_verde.jpg
+              36 archivos        940.540 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dragonix
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+dragonix2.jpg
+11/01/2024  18:20    <DIR>          fotos
+x_cole.jpg
+x_logo.jpg
+               3 archivos        141.513 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dragonix/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          delante
+11/01/2024  18:20    <DIR>          detras
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dragonix/cartas/delante
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+50.jpg
+51.jpg
+52.jpg
+53.jpg
+54.jpg
+55.jpg
+56.jpg
+57.jpg
+58.jpg
+59.jpg
+60.jpg
+61.jpg
+62.jpg
+63.jpg
+64.jpg
+65.jpg
+66.jpg
+67.jpg
+68.jpg
+69.jpg
+70.jpg
+              70 archivos      2.004.988 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dragonix/cartas/detras
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+50.jpg
+51.jpg
+52.jpg
+53.jpg
+54.jpg
+55.jpg
+56.jpg
+57.jpg
+58.jpg
+59.jpg
+60.jpg
+61.jpg
+62.jpg
+63.jpg
+64.jpg
+65.jpg
+66.jpg
+67.jpg
+68.jpg
+69.jpg
+70.jpg
+              70 archivos      1.914.655 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dragonix/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+              36 archivos      2.672.278 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dulcesol
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          Desafio
+11/01/2024  18:20    <DIR>          Doraemon
+11/01/2024  18:20    <DIR>          Dragon2
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dulcesol/Desafio
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dulcesol/Desafio/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+               5 archivos         77.304 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dulcesol/Doraemon
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dulcesol/Doraemon/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dulcesol/Dragon2
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Dulcesol/Dragon2/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Discos_01.jpg
+Discos_02.jpg
+Discos_03.jpg
+Discos_04.jpg
+Discos_05.jpg
+Discos_06.jpg
+Discos_07.jpg
+Discos_08.jpg
+Discos_09.jpg
+Discos_10.jpg
+Lazadores_01.jpg
+Lazadores_02.jpg
+Lazadores_03.jpg
+Lazadores_04.jpg
+Lazadores_05.jpg
+Lazadores_06.jpg
+Lazadores_07.jpg
+Lazadores_08.jpg
+Lazadores_09.jpg
+Lazadores_10.jpg
+              20 archivos      2.018.562 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          Atomic
+11/01/2024  18:20    <DIR>          Cartoon
+11/01/2024  18:20    <DIR>          Eclipse
+11/01/2024  18:20    <DIR>          Elemental
+11/01/2024  18:20    <DIR>          Energheia
+11/01/2024  18:20    <DIR>          FinalEvolution
+11/01/2024  18:20    <DIR>          Mystica
+11/01/2024  18:20    <DIR>          Mythos
+11/01/2024  18:20    <DIR>          Neorganic
+Revista_01.jpg
+Revista_02.jpg
+Revista_03.jpg
+Revista_04.jpg
+Revista_05.jpg
+Revista_06.jpg
+Revista_07.jpg
+Revista_08.jpg
+Revista_09.jpg
+Revista_10.jpg
+Revista_11.jpg
+Revista_12.jpg
+Revista_13.jpg
+11/01/2024  18:20    <DIR>          Serie1
+11/01/2024  18:20    <DIR>          Serie2
+11/01/2024  18:20    <DIR>          Serie3
+11/01/2024  18:20    <DIR>          Titanium
+              13 archivos        555.663 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Atomic
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+Gormiti-Atomic.png
+               1 archivos        130.285 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Atomic/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Ancianocentinela.jpg
+Barbataus.jpg
+Bombos.jpg
+Brasas.jpg
+Caballeromisterioso.jpg
+Carrapax.jpg
+Cavarex.jpg
+Cometierra.jpg
+Cuervomagico.jpg
+Dedalo.jpg
+Devoramentes.jpg
+Diamantes.jpg
+Dragon.jpg
+Espora.jpg
+Estalactita.jpg
+Geyser.jpg
+Halcon.jpg
+Helico.jpg
+Helios.jpg
+Hipnorana.jpg
+Hojacero.jpg
+Horrorprofundo.jpg
+Inmovil.jpg
+Kolossus.jpg
+Lanzapiedras.jpg
+Morena.jpg
+Multiplop.jpg
+Oscurasanguijuela.jpg
+Pesadilladefuego.jpg
+Rocatauro.jpg
+Sferst.jpg
+Suplicio.jpg
+Tartantica.jpg
+Trasera_Serie_Atomic.jpg
+Troncanon.jpg
+Vorticus.jpg
+              36 archivos      1.336.162 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Atomic/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Ancianocentinela.jpg
+Barbataus.jpg
+Bombos.jpg
+Brasas.jpg
+Caballeromisterioso.jpg
+Carrapax.jpg
+catapultaaire.jpg
+catapultabosque.jpg
+catapultamar.jpg
+catapultatierra.jpg
+catapultavolcan.jpg
+Cavarex.jpg
+Cometierra.jpg
+Cuervomagico.jpg
+Dedalo.jpg
+Devoramentes.jpg
+Diamantes.jpg
+Dragon.jpg
+Espora.jpg
+Estalactita.jpg
+Geyser.jpg
+Halcon.jpg
+Helico.jpg
+Helios.jpg
+Hipnorana.jpg
+Hojacero.jpg
+Horrorprofundo.jpg
+Inmovil.jpg
+Kolossus.jpg
+Lanzapiedras.jpg
+Morena.jpg
+Multiplop.jpg
+Oscurasanguijuela.jpg
+Pesadilladefuego.jpg
+Rocatauro.jpg
+Sferst.jpg
+Suplicio.jpg
+Tartantica.jpg
+Troncanon.jpg
+Vorticus.jpg
+              40 archivos      1.082.847 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Cartoon
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+Gormiti-Cartoon.jpg
+               1 archivos         87.041 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Cartoon/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+aguilasolitaria.jpg
+angeldefuego.jpg
+aracno.jpg
+bombos.jpg
+bombosplata.jpg
+cavarex.jpg
+cavarexoro.jpg
+cavarexplata.jpg
+delos.jpg
+dragon.jpg
+espaldacero.jpg
+espaldacerooro.jpg
+espaldaceroplata.jpg
+espora.jpg
+guardianaullador.jpg
+guardianaulladorrevista.jpg
+halconsilencioso.jpg
+halconsilenciosooro.jpg
+horrorprofundo.jpg
+horrorprofundo_isla.jpg
+jessica.jpg
+lanzafuegos.jpg
+lanzapiedras.jpg
+latigoletal.jpg
+lavion.jpg
+lavor.jpg
+lucas.jpg
+magmion.jpg
+martillo.jpg
+martillodefuego.jpg
+martillorevista.jpg
+mimeticus.jpg
+mimeticusoro.jpg
+mimeticusplata.jpg
+miradamagica.jpg
+miradamagicarevista.jpg
+nick.jpg
+rocatauro.jpg
+rocataurorevista.jpg
+tartantica.jpg
+tartanticarevista.jpg
+terremoto.jpg
+toby.jpg
+toby_isla.jpg
+troncanon.jpg
+troncanonrevista.jpg
+              46 archivos      1.969.312 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Cartoon/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+01.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+01b.jpg
+01p.jpg
+02.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+02b.jpg
+02p.jpg
+03.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+03b.jpg
+03p.jpg
+04.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+04b.jpg
+04p.jpg
+05.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+05b.jpg
+05p.jpg
+06.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+06b.jpg
+06p.jpg
+07.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+07b.jpg
+07p.jpg
+08.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+08b.jpg
+08p.jpg
+09.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+099.jpg
+09b.jpg
+09p.jpg
+10.jpg
+100.jpg
+101.jpg
+102.jpg
+103.jpg
+104.jpg
+105.jpg
+106.jpg
+107.jpg
+108.jpg
+109.jpg
+10b.jpg
+10p.jpg
+11.jpg
+110.jpg
+111.jpg
+112.jpg
+113.jpg
+114.jpg
+115.jpg
+116.jpg
+117.jpg
+118.jpg
+119.jpg
+11b.jpg
+11p.jpg
+12.jpg
+120.jpg
+121.jpg
+122.jpg
+123.jpg
+124.jpg
+125.jpg
+126.jpg
+127.jpg
+128.jpg
+129.jpg
+12b.jpg
+12p.jpg
+13.jpg
+130.jpg
+131.jpg
+132.jpg
+133.jpg
+134.jpg
+135.jpg
+136.jpg
+137.jpg
+138.jpg
+139.jpg
+13b.jpg
+13p.jpg
+14.jpg
+140.jpg
+141.jpg
+142.jpg
+143.jpg
+144.jpg
+14b.jpg
+14p.jpg
+15.jpg
+15b.jpg
+15p.jpg
+16.jpg
+16b.jpg
+16p.jpg
+17.jpg
+17b.jpg
+17p.jpg
+18.jpg
+18b.jpg
+18p.jpg
+19.jpg
+19b.jpg
+19p.jpg
+20.jpg
+20b.jpg
+20p.jpg
+21.jpg
+21b.jpg
+21p.jpg
+22.jpg
+22b.jpg
+22p.jpg
+23.jpg
+23b.jpg
+23p.jpg
+24.jpg
+24b.jpg
+24p.jpg
+25.jpg
+25b.jpg
+25p.jpg
+26.jpg
+26b.jpg
+26p.jpg
+27.jpg
+27b.jpg
+27p.jpg
+28.jpg
+28b.jpg
+28p.jpg
+29.jpg
+29b.jpg
+29p.jpg
+30.jpg
+30b.jpg
+30p.jpg
+31.jpg
+31b.jpg
+31p.jpg
+32.jpg
+32b.jpg
+32p.jpg
+33.jpg
+33b.jpg
+33p.jpg
+34.jpg
+34b.jpg
+34p.jpg
+35.jpg
+35b.jpg
+35p.jpg
+36.jpg
+36b.jpg
+36p.jpg
+37.jpg
+37b.jpg
+37p.jpg
+38.jpg
+38b.jpg
+38p.jpg
+39.jpg
+39b.jpg
+39p.jpg
+40.jpg
+40b.jpg
+40p.jpg
+41.jpg
+41b.jpg
+41p.jpg
+42.jpg
+42b.jpg
+42p.jpg
+43.jpg
+43b.jpg
+43p.jpg
+44.jpg
+44b.jpg
+44p.jpg
+a.jpg
+aguilasolitaria.jpg
+angeldefuego.jpg
+aracno.jpg
+b.jpg
+bombos.jpg
+bombosplata.jpg
+c.jpg
+cavarex.jpg
+cavarexoro.jpg
+cavarexplata.jpg
+d.jpg
+delos.jpg
+dragon.jpg
+e.jpg
+espaldacero.jpg
+espaldacerooro.jpg
+espaldaceroplata.jpg
+espora.jpg
+f.jpg
+g.jpg
+guardianaullador.jpg
+guardianaulladorrevista.jpg
+h.jpg
+halconsilencioso.jpg
+halconsilenciosooro.jpg
+horrorprofundo.jpg
+horrorprofundo_Isla.jpg
+i.jpg
+j.jpg
+jessica.jpg
+k.jpg
+l.jpg
+lanzafuegos.jpg
+lanzapiedras.jpg
+latigoletal.jpg
+lavion.jpg
+lavor.jpg
+lucas-guardianaullador.jpg
+lucas.jpg
+Lucas_Gigante.JPG
+m.jpg
+magmion.jpg
+martillo.jpg
+martillodefuego.jpg
+martillorevista.jpg
+mimeticus.jpg
+mimeticusoro.jpg
+mimeticusplata.jpg
+mini_aguilasolitaria.jpg
+mini_bombos.jpg
+mini_espora.jpg
+mini_halconsilencioso.jpg
+mini_horrorprofundo.jpg
+mini_jessica.jpg
+mini_lanzapiedras.jpg
+mini_lavion.jpg
+mini_lucas.jpg
+mini_martillo.jpg
+mini_nick.jpg
+mini_tartantica.jpg
+mini_terremoto.jpg
+mini_toby.jpg
+mini_troncanon.jpg
+miradamagica.jpg
+miradamagicarevista.jpg
+n.jpg
+nick.jpg
+o.jpg
+p.jpg
+rocatauro.jpg
+rocataurorevista.jpg
+tartantica.jpg
+tartanticarevista.jpg
+terremoto.jpg
+toby.jpg
+toby_isla.jpg
+troncanon.jpg
+troncanonrevista.jpg
+             355 archivos     13.974.693 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Eclipse
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+Gormiti-Eclipse.jpg
+               1 archivos         64.567 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Eclipse/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+AludDeRocasRevista_delante.jpg
+AludDeRocas_delante.jpg
+AludDeRocas_detras.jpg
+Armageddon_delante.jpg
+Armageddon_detras.jpg
+Bertz_delante.jpg
+Bertz_detras.jpg
+CanonRoble_delante.jpg
+CanonRoble_detras.jpg
+Ciclope_delante.jpg
+Ciclope_detras.jpg
+CuernolmoRevista_delante.jpg
+Cuernolmo_delante.jpg
+Cuernolmo_detras.jpg
+Diamantes_delante.jpg
+Diamantes_detras.jpg
+Estrellas_delante.jpg
+Estrellas_detras.jpg
+Faunante_delante.jpg
+Faunante_detras.jpg
+Gorgus_delante.jpg
+Gorgus_detras.jpg
+GritadorCiego_delante.jpg
+GritadorCiego_detras.jpg
+Hipopotamo_delante.jpg
+Hipopotamo_detras.jpg
+Incubion_delante.jpg
+Incubion_detras.jpg
+JabaliToro_delante.jpg
+JabaliToro_detras.jpg
+Luxor_delante.jpg
+Luxor_detras.jpg
+Magmion_delante.jpg
+Magmion_detras.jpg
+Mandragon_delante.jpg
+Mandragon_detras.jpg
+Meteorix_delante.jpg
+Meteorix_detras.jpg
+Mimmic_delante.jpg
+Mimmic_detras.jpg
+Moloch_delante.jpg
+Moloch_detras.jpg
+Morsicor_delante.jpg
+Morsicor_detras.jpg
+Obscurio_delante.jpg
+Obscurio_detras.jpg
+Oneiron_delante.jpg
+Oneiron_detras.jpg
+Paquidermion_delante.jpg
+Paquidermion_detras.jpg
+Piquiavex_delante.jpg
+Piquiavex_detras.jpg
+Plasmarei_delante.jpg
+Plasmarei_detras.jpg
+Rondor_delante.jpg
+Rondor_detras.jpg
+SenorDelAireSE_delante.jpg
+SenorDelAire_delante.jpg
+SenorDelAire_detras.jpg
+SenorDeLaTierraSE_delante.jpg
+SenorDeLaTierra_delante.jpg
+SenorDeLaTierra_detras.jpg
+SenorDelBosqueSE_delante.jpg
+SenorDelBosque_delante.jpg
+SenorDelBosque_detras.jpg
+SenorDelMarSE_delante.jpg
+SenorDelMar_delante.jpg
+SenorDelMar_detras.jpg
+Sirgius_delante.jpg
+Sirgius_detras.jpg
+Sonorca_Delante.jpg
+Sonorca_Detras.jpg
+SupremoLuminoso_delante.jpg
+SupremoLuminoso_detras.jpg
+Swampolion_delante.jpg
+Swampolion_detras.jpg
+Trasera_No_Disponible.jpg
+Xiron_delante.jpg
+Xiron_detras.jpg
+              79 archivos      3.945.413 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Eclipse/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+3dpuzzle_1.jpg
+3dpuzzle_2.jpg
+3dpuzzle_3.jpg
+AludDeRocas.jpg
+AludDeRocasRevista11.jpg
+Armageddon.jpg
+Bertz.jpg
+CanonRoble.jpg
+Ciclope.jpg
+Cuernolmo.jpg
+CuernolmoRevista13.jpg
+11/01/2024  18:20    <DIR>          del
+11/01/2024  18:20    <DIR>          det
+Diamantes.jpg
+Estrellas.jpg
+Faunante.jpg
+Gorgus.jpg
+GritadorCiego.jpg
+Hipopotamo.jpg
+Incubion.jpg
+JabaliToro.jpg
+Luxor.jpg
+Magmion.jpg
+Mandragon.jpg
+Meteorix.jpg
+Mimmic.jpg
+mini_Armageddon.jpg
+mini_Faunante.jpg
+mini_GritadorCiego.jpg
+mini_Hipopotamo.jpg
+mini_Incubion.jpg
+mini_Jabalitoro.jpg
+mini_Obscurio.jpg
+mini_Plasmarei.jpg
+mini_SenorDelAire.jpg
+mini_SenorDeLaTierra.jpg
+mini_SenorDelBosque.jpg
+mini_SenorDelMar.jpg
+mini_Sirgius.jpg
+mini_SupremoLuminoso.jpg
+Moloch.jpg
+Morsicor.jpg
+Obscurio.jpg
+Oneiron.jpg
+Paquidermion.jpg
+11/01/2024  18:20    <DIR>          peg
+Piquiavex.jpg
+Plasmarei.jpg
+Rondor.jpg
+SenorDelAire.jpg
+SenorDelAireSE.jpg
+SenorDeLaTierra.jpg
+SenorDeLaTierraSE.jpg
+SenorDelBosque.jpg
+SenorDelBosqueSE.jpg
+SenorDelMar.jpg
+SenorDelMarSE.jpg
+Sirgius.jpg
+Sonorca.jpg
+SupremoLuminoso.jpg
+Swampolion.jpg
+Xiron.jpg
+              59 archivos      2.433.086 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Eclipse/fotos/del
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+50.jpg
+              50 archivos      2.423.992 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Eclipse/fotos/det
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+50.jpg
+              50 archivos      2.491.241 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Eclipse/fotos/peg
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+50.jpg
+              50 archivos      3.532.147 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Elemental
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Elemental/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Abis.jpg
+Alaletal.jpg
+Ancianogrifon.jpg
+Antorcha.jpg
+AntorchaDorado.jpg
+Artefacto.jpg
+Astix.jpg
+Bubamboo.jpg
+Cabezagranito.jpg
+Clubtronco.jpg
+Coral.jpg
+CoralDorado.jpg
+Destructor.jpg
+Encantador.jpg
+Furialava.jpg
+Gancholava.jpg
+Hojapodrida.jpg
+Jessica.jpg
+Lavion.jpg
+Lerrix.jpg
+Likasau.jpg
+Liuk.jpg
+Lucas.jpg
+Magmasnake.jpg
+Magmion.jpg
+Malletbeard.jpg
+MalletbeardDorado.jpg
+Marmolex.jpg
+Marton.jpg
+Miedoprofundo.jpg
+Mollusc.jpg
+Nick.jpg
+Papillus.jpg
+PapillusDorado.jpg
+Pignavex.jpg
+Rhino.jpg
+Sandis.jpg
+SenorAire.jpg
+SenorBosque.jpg
+SenorMar.jpg
+SenorTierra.jpg
+Terremoto.jpg
+TerremotoDorado.jpg
+Toby.jpg
+              44 archivos      1.747.120 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Elemental/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Abis.jpg
+Alaletal.jpg
+AncianoGrifon.jpg
+Antorcha.jpg
+AntorchaDorado.jpg
+Artefacto.jpg
+Astix.jpg
+Bubamboo.jpg
+Cabezagranito.jpg
+Clubtronco.jpg
+Coral.jpg
+CoralDorado.jpg
+Destructor.jpg
+Encantador.jpg
+Furialava.jpg
+Gancholava.jpg
+Hojapodrida.jpg
+Jessica.jpg
+Lavion.jpg
+Lerrix.jpg
+Likasau.jpg
+Liuk.jpg
+Lucas.jpg
+Magmasnake.jpg
+Magmion.jpg
+Malletbeard.jpg
+MalletbeardDorado.jpg
+Marmolex.jpg
+Marton.jpg
+MiedoProfundo.jpg
+miniMagmasnake.jpg
+miniSenorMar.jpg
+miniToby.jpg
+Mollusc.jpg
+Nick.jpg
+Papillus.jpg
+PapillusDorado.jpg
+Pignavex.jpg
+Rhino.jpg
+Sandis.jpg
+SenorAire.jpg
+SenorBosque.jpg
+SenorMar.jpg
+SenorTierra.jpg
+Terremoto.jpg
+TerremotoDorado.jpg
+Toby.jpg
+              47 archivos      1.507.547 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Energheia
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+Gormiti-Energheia.jpg
+               1 archivos          8.216 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Energheia/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+AguilaSolitaria.jpg
+Alos.jpg
+AngelDeFuego.jpg
+Aracno.jpg
+AtrapaMentes.jpg
+Cangro.jpg
+Delos.jpg
+DestructorSabio.jpg
+Electricon.jpg
+Espaldacero.jpg
+EspectroMultiforme.jpg
+Florus.jpg
+FuriaCiega.jpg
+Gheos.jpg
+Gravitus.jpg
+GuardianAullador.jpg
+GuardianSolitario.jpg
+Insecticus.jpg
+Insector.jpg
+LanzaFuegos.jpg
+LatigoLetal.jpg
+Lavion.jpg
+Lavor.jpg
+Magmion.jpg
+Malva.jpg
+Mantra.jpg
+Martillo.jpg
+MartilloDeFuego.jpg
+Mastodonte.jpg
+Maton.jpg
+Medusantica.jpg
+Mimeticus.jpg
+MiradaMagica.jpg
+Noctis.jpg
+PicoAcero.jpg
+Polypus.jpg
+Polypusrevista.jpg
+Rastreador.jpg
+Tasarau.jpg
+Tenazor.jpg
+Terremoto.jpg
+Toperforador.jpg
+TrepadorFurioso.jpg
+              43 archivos      7.549.861 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Energheia/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+AguilaSolitaria.jpg
+Alos.jpg
+AngelDeFuego.jpg
+Aracno.jpg
+AtrapaMentes.jpg
+Cangro.jpg
+Delos.jpg
+DestructorSabio.jpg
+Electricon.jpg
+Espaldacero.jpg
+EspectroMultiforme.jpg
+Florus.jpg
+FuriaCiega.jpg
+Gheos.jpg
+Gravitus.jpg
+GuardianAullador.jpg
+GuardianSolitario.jpg
+Insecticus.jpg
+Insector.jpg
+LanzaFuegos.jpg
+LatigoLetal.jpg
+Lavion.jpg
+Lavor.jpg
+Magmion.jpg
+Malva.jpg
+Mantra.jpg
+Martillo.jpg
+MartilloDeFuego.jpg
+Mastodonte.jpg
+Maton.jpg
+Medusantica.jpg
+Mimeticus.jpg
+MiradaMagica.jpg
+Noctis.jpg
+PicoAcero.jpg
+Polypus.jpg
+Polypusrevista.jpg
+Rastreador.jpg
+Tasarau.jpg
+Tenazor.jpg
+Terremoto.jpg
+Toperforador.jpg
+TrepadorFurioso.jpg
+              43 archivos      1.169.115 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/FinalEvolution
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+Gormiti-FinalEvolution.jpg
+               1 archivos         15.796 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/FinalEvolution/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+AguilaSolitaria.jpg
+Alos.jpg
+Angeldefuego.jpg
+Aracno.jpg
+Arenis.jpg
+Armageddon.jpg
+Atrapamentes.jpg
+Batederoble.jpg
+Brags.jpg
+Cangro.jpg
+Centinela.jpg
+Comet.jpg
+Crudelion.jpg
+Delos.jpg
+DestructorSabio.jpg
+Devilfenix.jpg
+Dragon.jpg
+Electricon.jpg
+Electrizante.jpg
+Espaldacero.jpg
+Espectromultiforme.jpg
+Florus.jpg
+Forgius.jpg
+Fosil.jpg
+Furiaciega.jpg
+Gheos.jpg
+Granarbol.jpg
+Gravitus.jpg
+Guardian.jpg
+Guardianaullador.jpg
+GuardianSolitario.jpg
+Hueconegro.jpg
+Imprevisible.jpg
+Insecticus.jpg
+Insector.jpg
+Lanzafuegos.jpg
+Latigoletal.jpg
+Lavion.jpg
+Lavor.jpg
+Lenguacida.jpg
+Luminor.jpg
+Magitronco.jpg
+Magmion.jpg
+Magufo.jpg
+Malva.jpg
+Mantra.jpg
+Martillo.jpg
+Martillodefuego.jpg
+Mastodonte.jpg
+Maton.jpg
+Medusantica.jpg
+Mimeticus.jpg
+MiradaMagica.jpg
+Misticafalena.jpg
+Musgantiguo.jpg
+Narvalion.jpg
+Navus.jpg
+Nobilmantis.jpg
+Noctis.jpg
+Obscurio.jpg
+Opalonegro.jpg
+Pantanera.jpg
+Pantanis.jpg
+PicoAcero.jpg
+Picodeacero.jpg
+Picorocoso.jpg
+Polypus.jpg
+Polypusrevista.jpg
+Prismagon.jpg
+Ramagarra.jpg
+Rastreador.jpg
+Rock.jpg
+Skorpios.jpg
+Solaris.jpg
+Sombrasesina.jpg
+Spiritonero.jpg
+Squalis.jpg
+Tasarau.jpg
+Tenazor.jpg
+Tentaclos.jpg
+Terremoto.jpg
+Thorg.jpg
+Toperforador.jpg
+Trepadorfurioso.jpg
+              84 archivos      3.511.888 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/FinalEvolution/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+AguilaSolitaria.jpg
+Alos.jpg
+Angeldefuego.jpg
+Aracno.jpg
+Arenis.jpg
+Armageddon.jpg
+Atrapamentes.jpg
+Batederoble.jpg
+Brags.jpg
+Cangro.jpg
+Centinela.jpg
+Comet.jpg
+Crudelion.jpg
+Delos.jpg
+DestructorSabio.jpg
+Devilfenix.jpg
+Dragon.jpg
+Electricon.jpg
+Electrizante.jpg
+Espaldacero.jpg
+Espectromultiforme.jpg
+Florus.jpg
+Forgius.jpg
+Fosil.jpg
+Furiaciega.jpg
+Gheos.jpg
+Granarbol.jpg
+Gravitus.jpg
+Guardian.jpg
+Guardianaullador.jpg
+GuardianSolitario.jpg
+Hueconegro.jpg
+Imprevisible.jpg
+Insecticus.jpg
+Insector.jpg
+Lanzafuegos.jpg
+Latigoletal.jpg
+Lavion.jpg
+Lavor.jpg
+Lenguacida.jpg
+Luminor.jpg
+Lunaris.jpg
+Magitronco.jpg
+Magmion.jpg
+Magufo.jpg
+Malva.jpg
+Mantra.jpg
+Martillo.jpg
+Martillodefuego.jpg
+Mastodonte.jpg
+Maton.jpg
+Medusantica.jpg
+Mimeticus.jpg
+MiradaMagica.jpg
+Misticafalena.jpg
+Musgantiguo.jpg
+Narvalion.jpg
+Navus.jpg
+Nobilmantis.jpg
+Noctis.jpg
+Obscurio.jpg
+Opalonegro.jpg
+Pantanera.jpg
+Pantanis.jpg
+PicoAcero.jpg
+Picodeacero.jpg
+Picorocoso.jpg
+Polypus.jpg
+Polypusrevista.jpg
+Prismagon.jpg
+Ramagarra.jpg
+Rastreador.jpg
+Rock.jpg
+Skorpios.jpg
+Solaris.jpg
+Sombrasesina.jpg
+Spiritonero.jpg
+Squalis.jpg
+Tasarau.jpg
+Tenazor.jpg
+Tentaclos.jpg
+Terremoto.jpg
+Thorg.jpg
+Toperforador.jpg
+Trepadorfurioso.jpg
+              85 archivos      2.515.633 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Mystica
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+Gormiti-Mystica.jpg
+               1 archivos         19.620 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Mystica/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+AguilaSolitaria.jpg
+Alos.jpg
+AngelDeFuego.jpg
+Aracno.jpg
+Atrapamentes.jpg
+Cangro.jpg
+Delos.jpg
+DestructorSabio.jpg
+Electricon.jpg
+Espaldacero.jpg
+EspectroMultiforme.jpg
+Florus.jpg
+FuriaCiega.jpg
+Gheos.jpg
+Gravitus.jpg
+GuardianAullador.jpg
+GuardianSolitario.jpg
+Insecticus.jpg
+Insector.jpg
+LanzaFuegos.jpg
+LatigoLetal.jpg
+Lavion.jpg
+Lavor.jpg
+Magmion.jpg
+Malva.jpg
+Mantra.jpg
+Martillo.jpg
+MartilloDeFuego.jpg
+Mastodonte.jpg
+Maton.jpg
+Medusantica.jpg
+Mimeticus.jpg
+MiradaMagica.jpg
+Noctis.jpg
+PicoAcero.jpg
+Polypus.jpg
+Rastreador.jpg
+Tasarau.jpg
+Tenazor.jpg
+Terremoto.jpg
+Toperforador.jpg
+TrepadorFurioso.jpg
+              42 archivos      1.501.164 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Mystica/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+AguilaSolitaria.jpg
+Alos.jpg
+AngelDeFuego.jpg
+Aracno.jpg
+AtrapaMentes.jpg
+Cangro.jpg
+Delos.jpg
+DestructorSabio.jpg
+Electricon.jpg
+Espaldacero.jpg
+EspectroMultiforme.jpg
+Florus.jpg
+FuriaCiega.jpg
+Gheos.jpg
+Gravitus.jpg
+GuardianAullador.jpg
+GuardianSolitario.jpg
+Insecticus.jpg
+Insector.jpg
+LanzaFuegos.jpg
+LatigoLetal.jpg
+Lavion.jpg
+Lavor.jpg
+Magmion.jpg
+Malva.jpg
+Mantra.jpg
+Martillo.jpg
+MartilloDeFuego.jpg
+Mastodonte.jpg
+Maton.jpg
+Medusantica.jpg
+Mimeticus.jpg
+MiradaMagica.jpg
+Noctis.jpg
+PicoAcero.jpg
+Polypus.jpg
+Rastreador.jpg
+Tasarau.jpg
+Tenazor.jpg
+Terremoto.jpg
+Toperforador.jpg
+TrepadorFurioso.jpg
+              42 archivos      1.264.832 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Mythos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+catalogatoremythos1hb3.jpg
+11/01/2024  18:20    <DIR>          fotos
+gormiti-mythos.jpg
+11/01/2024  18:20    <DIR>          mini
+               2 archivos        575.933 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Mythos/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Arenis.jpg
+Armageddon.jpg
+Batederoble.jpg
+Brags.jpg
+Centinela.jpg
+Comet.jpg
+Crudelion.jpg
+Devilfenix.jpg
+Dragon.jpg
+Electrizante.jpg
+Forgius.jpg
+Fosil.jpg
+Granarbol.jpg
+Guardian.jpg
+Hueconegro.jpg
+Imprevisible.jpg
+Lenguacida.jpg
+Luminor.jpg
+Lunaris.jpg
+Magitronco.jpg
+Magufo.jpg
+Misticafalena.jpg
+Musgantiguo.jpg
+Narvalion.jpg
+Navus.jpg
+Nobilmantis.jpg
+Obscurio.jpg
+Opalonegro.jpg
+Pantanera.jpg
+Pantanis.jpg
+Picodeacero.jpg
+Picorocoso.jpg
+Prismagon.jpg
+Ramagarra.jpg
+Rock.jpg
+Skorpios.jpg
+Solaris.jpg
+Sombrasesina.jpg
+Spiritonero.jpg
+Squalis.jpg
+Tentaclos.jpg
+Thorg.jpg
+Trasera_No_Disponible.jpg
+              43 archivos      1.648.266 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Mythos/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Arenis.jpg
+Armageddon.jpg
+Batederoble.jpg
+Brags.jpg
+Centinela.jpg
+Comet.jpg
+Crudelion.jpg
+Devilfenix.jpg
+Dragon.jpg
+Electrizante.jpg
+Forgius.jpg
+Fosil.jpg
+Granarbol.jpg
+Guardian.jpg
+Hueconegro.jpg
+Imprevisible.jpg
+Lenguacida.jpg
+Luminor.jpg
+Lunaris.jpg
+Magitronco.jpg
+Magufo.jpg
+Misticafalena.jpg
+Musgantiguo.jpg
+Narvalion.jpg
+Navus.jpg
+Nobilmantis.jpg
+Obscurio.jpg
+Opalonegro.jpg
+Pantanera.jpg
+Pantanis.jpg
+Picodeacero.jpg
+Picorocoso.jpg
+Prismagon.jpg
+Ramagarra.jpg
+Rock.jpg
+Skorpios.jpg
+Solaris.jpg
+Sombrasesina.jpg
+Spiritonero.jpg
+Squalis.jpg
+Tentaclos.jpg
+Thorg.jpg
+              42 archivos      1.154.747 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Mythos/mini
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Mythos/mini/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Arenis.jpg
+Armageddon.jpg
+Brags.jpg
+Comet.jpg
+Devilfenix.jpg
+Dragon.jpg
+Forgius.jpg
+Granarbol.jpg
+Luminor.jpg
+Magitronco.jpg
+Magufo.jpg
+Musgantiguo.jpg
+Narvalion.jpg
+Nobilmantis.jpg
+Obscurio.jpg
+Pantanera.jpg
+Picorocoso.jpg
+Solaris.jpg
+Sombrasesina.jpg
+Squalis.jpg
+Thorg.jpg
+              21 archivos        966.872 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Neorganic
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Neorganic/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+aniqueante_delante.jpg
+aniqueante_detras.jpg
+artillante_delante.jpg
+artillante_detras.jpg
+balistor_delante.jpg
+balistor_detras.jpg
+cavitus_delante.jpg
+cavitus_detras.jpg
+cortex_delante.jpg
+cortex_detras.jpg
+ederus_delante.jpg
+ederus_detras.jpg
+gormbatiente_aire_1_delante.jpg
+gormbatiente_aire_1_detras.jpg
+gormbatiente_aire_2_delante.jpg
+gormbatiente_aire_2_detras.jpg
+gormbatiente_bosque_1_delante.jpg
+gormbatiente_bosque_1_detras.jpg
+gormbatiente_bosque_2_delante.jpg
+gormbatiente_bosque_2_detras.jpg
+gormbatiente_fuego_1_delante.jpg
+gormbatiente_fuego_1_detras.jpg
+gormbatiente_fuego_2_delante.jpg
+gormbatiente_fuego_2_detras.jpg
+gormbatiente_mar_1_delante.jpg
+gormbatiente_mar_1_detras.jpg
+gormbatiente_mar_2_delante.jpg
+gormbatiente_mar_2_detras.jpg
+gormbatiente_roca_1_delante.jpg
+gormbatiente_roca_1_detras.jpg
+gormbatiente_roca_2_delante.jpg
+gormbatiente_roca_2_detras.jpg
+lamaquatica_delante.jpg
+lamaquatica_detras.jpg
+llamelicus_delante.jpg
+llamelicus_detras.jpg
+magmion_delante.jpg
+magmion_detras.jpg
+magor_delante.jpg
+magor_detras.jpg
+memeltor_delante.jpg
+memeltor_detras.jpg
+metaloide_delante.jpg
+metaloide_detras.jpg
+nefastor_delante.jpg
+nefastor_detras.jpg
+oscurio_delante.jpg
+oscurio_detras.jpg
+petrolius_delante.jpg
+petrolius_detras.jpg
+pikaros_delante.jpg
+pikaros_detras.jpg
+senordelaire_delante.jpg
+senordelaire_detras.jpg
+senordelatierra_delante.jpg
+senordelatierra_detras.jpg
+senordelbosque_delante.jpg
+senordelbosque_detras.jpg
+senordelmar_delante.jpg
+senordelmar_detras.jpg
+squidus_delante.jpg
+squidus_detras.jpg
+tidus_delante.jpg
+tidus_detras.jpg
+Trasera_No_Disponible.jpg
+vangor_delante.jpg
+vangor_detras.jpg
+viejosabio_delante.jpg
+viejosabio_detras.jpg
+vultur_delante.jpg
+vultur_detras.jpg
+              71 archivos      4.145.438 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Neorganic/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+01b.jpg
+02.jpg
+02b.jpg
+03.jpg
+03b.jpg
+04.jpg
+04b.jpg
+05.jpg
+05b.jpg
+06.jpg
+06b.jpg
+07.jpg
+07b.jpg
+08.jpg
+08b.jpg
+09.jpg
+09b.jpg
+10.jpg
+10b.jpg
+11.jpg
+11b.jpg
+12.jpg
+12b.jpg
+13.jpg
+13b.jpg
+14.jpg
+14b.jpg
+15.jpg
+15b.jpg
+16.jpg
+16b.jpg
+17.jpg
+17b.jpg
+18.jpg
+18b.jpg
+19.jpg
+19b.jpg
+20.jpg
+20b.jpg
+21.jpg
+21b.jpg
+22.jpg
+22b.jpg
+23.jpg
+23b.jpg
+24.jpg
+24b.jpg
+25.jpg
+25b.jpg
+26.jpg
+26b.jpg
+27.jpg
+27b.jpg
+28.jpg
+28b.jpg
+29.jpg
+29b.jpg
+30.jpg
+30b.jpg
+31.jpg
+31b.jpg
+32.jpg
+32b.jpg
+33.jpg
+33b.jpg
+34.jpg
+34b.jpg
+35.jpg
+35b.jpg
+36.jpg
+36b.jpg
+37.jpg
+37b.jpg
+38.jpg
+38b.jpg
+39.jpg
+39b.jpg
+40.jpg
+40b.jpg
+41.jpg
+41b.jpg
+42.jpg
+42b.jpg
+43.jpg
+43b.jpg
+44.jpg
+44b.jpg
+45.jpg
+45b.jpg
+46.jpg
+46b.jpg
+47.jpg
+47b.jpg
+48.jpg
+48b.jpg
+49.jpg
+49b.jpg
+50.jpg
+50b.jpg
+aniqueante.jpg
+artillante.jpg
+balistor.jpg
+cavitus.jpg
+cortex.jpg
+ederus.jpg
+gormbatiente_aire_1.jpg
+gormbatiente_aire_2.jpg
+gormbatiente_bosque_1.jpg
+gormbatiente_bosque_2.jpg
+gormbatiente_fuego_1.jpg
+gormbatiente_fuego_2.jpg
+gormbatiente_mar_1.jpg
+gormbatiente_mar_2.jpg
+gormbatiente_roca_1.jpg
+gormbatiente_roca_2.jpg
+lamaquatica.jpg
+llamelicus.jpg
+magmion.jpg
+magor.jpg
+memeltor.jpg
+metaloide.jpg
+nefastor.jpg
+no_disponiblegrande.jpg
+obscurio.jpg
+petrolius.jpg
+pikaros.jpg
+s01.jpg
+s02.jpg
+s03.jpg
+s04.jpg
+s05.jpg
+s06.jpg
+s07.jpg
+s08.jpg
+s09.jpg
+s10.jpg
+s11.jpg
+s12.jpg
+s13.jpg
+s14.jpg
+s15.jpg
+s16.jpg
+s17.jpg
+s18.jpg
+s19.jpg
+s20.jpg
+s21.jpg
+s22.jpg
+s23.jpg
+s24.jpg
+s25.jpg
+s26.jpg
+s27.jpg
+s28.jpg
+s29.jpg
+s30.jpg
+s31.jpg
+s32.jpg
+s33.jpg
+s34.jpg
+s35.jpg
+s36.jpg
+s37.jpg
+s38.jpg
+s39.jpg
+s40.jpg
+s41.jpg
+s42.jpg
+s43.jpg
+s44.jpg
+s45.jpg
+s46.jpg
+s47.jpg
+s48.jpg
+s49.jpg
+s50.jpg
+senordelaire.jpg
+senordelaire_SE.jpg
+senordelatierra.jpg
+senordelatierra_SE.jpg
+senordelbosque.jpg
+senordelbosque_SE.jpg
+senordelmar.jpg
+senordelmar_SE.jpg
+squidus.jpg
+tidus.jpg
+vangor.jpg
+viejosabio.jpg
+vultur.jpg
+             190 archivos      9.746.740 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie1
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+Gormiti-SerieI.jpg
+               1 archivos         19.620 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie1/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+AguilaSolitaria.jpg
+Alos.jpg
+AngelDeFuego.jpg
+Aracno.jpg
+AtrapaMentes.jpg
+Cangro.jpg
+Delos.jpg
+DestructorSabio.jpg
+Electricon.jpg
+Espaldacero.jpg
+EspectroMultiforme.jpg
+Florus.jpg
+FuriaCiega.jpg
+Gheos.jpg
+Gravitus.jpg
+GuardianAullador.jpg
+GuardianSolitario.jpg
+Insecticus.jpg
+Insector.jpg
+LanzaFuegos.jpg
+LatigoLetal.jpg
+Lavion.jpg
+Lavor.jpg
+Magmion.jpg
+Malva.jpg
+Mantra.jpg
+Martillo.jpg
+MartilloDeFuego.jpg
+Mastodonte.jpg
+Maton.jpg
+Medusantica.jpg
+Mimeticus.jpg
+MiradaMagica.jpg
+Noctis.jpg
+PicoDeAcero.jpg
+Polypus.jpg
+Rastreador.jpg
+Tasarau.jpg
+Tenazor.jpg
+Terremoto.jpg
+Toperforador.jpg
+TrepadorFurioso.jpg
+              42 archivos      1.501.164 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie1/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Aguilasolitaria.jpg
+Alos.jpg
+Angeldefuego.jpg
+Aracno.jpg
+Atrapamentes.jpg
+Cangro.jpg
+Delos.jpg
+DestructorSabio.jpg
+Electricon.jpg
+Espaldacero.jpg
+Espectromultiforme.jpg
+Florus.jpg
+Furiaciega.jpg
+Gheos.jpg
+Gravitus.jpg
+Guardianaullador.jpg
+GuardianSolitario.jpg
+Insecticus.jpg
+Insector.jpg
+Lanzafuegos.jpg
+LatigoLetal.jpg
+Lavion.jpg
+Lavor.jpg
+Magmion.jpg
+Malva.jpg
+Mantra.jpg
+Martillo.jpg
+Martillodefuego.jpg
+Mastodonte.jpg
+Maton.jpg
+Medusantica.jpg
+Mimeticus.jpg
+MiradaMagica.jpg
+Noctis.jpg
+PicoAcero.jpg
+Polypus.jpg
+Rastreador.jpg
+Tasarau.jpg
+Tenazor.jpg
+Terremoto.jpg
+Toperforador.jpg
+TrepadorFurioso.jpg
+              42 archivos      1.022.725 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie2
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+Gormiti-Serie2.jpg
+11/01/2024  18:20    <DIR>          mini
+               1 archivos         52.720 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie2/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Ancianocentinela.jpg
+Barbataus.jpg
+Bombos.jpg
+Brasas.jpg
+Caballeromisterioso.jpg
+Carrapax.jpg
+Cavarex.jpg
+Cometierra.jpg
+Cuervomagico.jpg
+Dedalo.jpg
+Devoramentes.jpg
+Diamantes.jpg
+Dragon.jpg
+Espora.jpg
+Estalactita.jpg
+Geyser.jpg
+Halcon.jpg
+Helico.jpg
+Helios.jpg
+Hipnorana.jpg
+Hojacero.jpg
+Horrorprofundo.jpg
+Inmovil.jpg
+Kolossus.jpg
+Lanzapiedras.jpg
+Morena.jpg
+Multiplop.jpg
+Oscurasanguijuela.jpg
+Pesadilladefuego.jpg
+Rocatauro.jpg
+Sferst.jpg
+Suplicio.jpg
+Tartantica.jpg
+Troncanon.jpg
+Vorticus.jpg
+              35 archivos      1.733.368 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie2/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Ancianocentinela.jpg
+Barbataus.jpg
+Bombos.jpg
+Brasas.jpg
+Caballeromisterioso.jpg
+Carrapax.jpg
+Cavarex.jpg
+Cometierra.jpg
+Cuervomagico.jpg
+Dedalo.jpg
+Devoramentes.jpg
+Diamantes.jpg
+Dragon.jpg
+Espora.jpg
+Estalactita.jpg
+Geyser.jpg
+Halcon.jpg
+Helico.jpg
+Helios.jpg
+Hipnorana.jpg
+Hojacero.jpg
+Horrorprofundo.jpg
+Inmovil.jpg
+Kolossus.jpg
+Lanzapiedras.jpg
+Morena.jpg
+Multiplop.jpg
+Oscurasanguijuela.jpg
+Pesadilladefuego.jpg
+Rocatauro.jpg
+Sferst.jpg
+Suplicio.jpg
+Tartantica.jpg
+Troncanon.jpg
+Vorticus.jpg
+              35 archivos        963.947 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie2/mini
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie2/mini/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Barbataus.jpg
+Brasas.jpg
+Caballeromisterioso.jpg
+Carrapax.jpg
+Cuervomagico.jpg
+Dedalo.jpg
+Espora.jpg
+Estalactita.jpg
+Halcon.jpg
+Helico.jpg
+Helios.jpg
+Hipnorana.jpg
+Horrorprofundo.jpg
+Kolossus.jpg
+Troncanon.jpg
+              15 archivos        397.445 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie3
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+Gormiti-Serie3.png
+11/01/2024  18:20    <DIR>          mini
+               1 archivos        132.306 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie3/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Arenis.jpg
+Armageddon.jpg
+Batederoble.jpg
+Brags.jpg
+Centinela.jpg
+Comet.jpg
+Crudeli�n.jpg
+Devilfenix.jpg
+Dragon.jpg
+Electrizante.jpg
+Forgius.jpg
+Fosil.jpg
+Granarbol.jpg
+Guardian.jpg
+Hueconegro.jpg
+Imprevisible.jpg
+Lenguacida.jpg
+Luminor.jpg
+Lunaris.jpg
+Magitronco.jpg
+Magufo.jpg
+Misticafalena.jpg
+Musgantiguo.jpg
+Narvalion.jpg
+Navus.jpg
+Nobilmantis.jpg
+Obscurio.jpg
+Opalonegro.jpg
+Pantanera.jpg
+Pantanis.jpg
+Picodeacero.jpg
+Picorocoso.jpg
+Prismagon.jpg
+Ramagarra.jpg
+Rock.jpg
+Skorpios.jpg
+Solaris.jpg
+Sombrasesina.jpg
+Spiritonero.jpg
+Squalis.jpg
+Tentaclos.jpg
+Thorg.jpg
+3.jpg
+              43 archivos      3.168.782 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie3/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Arenis.jpg
+Armageddon.jpg
+Batederoble.jpg
+Brags.jpg
+Centinela.jpg
+Comet.jpg
+Crudelion.jpg
+Devilfenix.jpg
+Dragon.jpg
+Electrizante.jpg
+Forgius.jpg
+Fosil.jpg
+Granarbol.jpg
+Guardian.jpg
+Hueconegro.jpg
+Imprevisible.jpg
+Lenguacida.jpg
+Luminor.jpg
+Lunaris.jpg
+Magitronco.jpg
+Magufo.jpg
+Misticafalena.jpg
+Musgantiguo.jpg
+Narvalion.jpg
+Navus.jpg
+Nobilmantis.jpg
+Obscurio.jpg
+Opalonegro.jpg
+Pantanera.jpg
+Pantanis.jpg
+Picodeacero.jpg
+Picorocoso.jpg
+Prismagon.jpg
+Ramagarra.jpg
+Rock.jpg
+Skorpios.jpg
+Solaris.jpg
+Sombrasesina.jpg
+Spiritonero.jpg
+Squalis.jpg
+Tentaclos.jpg
+Thorg.jpg
+              42 archivos      1.219.767 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie3/mini
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Serie3/mini/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Arenis.jpg
+Armageddon.jpg
+Brags.jpg
+Comet.jpg
+Devilfenix.jpg
+Dragon.jpg
+Forgius.jpg
+Granarbol.jpg
+Luminor.jpg
+Magitronco.jpg
+Magufo.jpg
+Musgantiguo.jpg
+Narvalion.jpg
+Nobilmantis.jpg
+Obscurio.jpg
+Pantanera.jpg
+Picorocoso.jpg
+Solaris.jpg
+Sombrasesina.jpg
+Squalis.jpg
+Thorg.jpg
+              21 archivos        360.149 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Titanium
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Titanium/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Aerolitex.jpg
+Aerolitex_txt.jpg
+Armageddon.jpg
+Armageddon_txt.jpg
+Birostris.jpg
+Birostris_txt.jpg
+Brancicante.jpg
+Brancicante_txt.jpg
+Cefalante.jpg
+Cefalante_txt.jpg
+Cinghios.jpg
+Cinghios_txt.jpg
+Diamanticon.jpg
+Diamanticon_txt.jpg
+Exiron.jpg
+Exiron_txt.jpg
+Faunus.jpg
+Faunus_txt.jpg
+Franius.jpg
+Franius_txt.jpg
+Gorgorribile.jpg
+Gorgorribile_txt.jpg
+Gorkon.jpg
+Gorkon_txt.jpg
+Graculor.jpg
+Graculor_txt.jpg
+Gridoscuro.jpg
+Gridoscuro_txt.jpg
+Illuminator.jpg
+Illuminator_txt.jpg
+Incubonero.jpg
+Incubonero_txt.jpg
+Iperipnopotamo.jpg
+Iperipnopotamo_txt.jpg
+Ipnoticon.jpg
+Ipnoticon_txt.jpg
+Lamaluce.jpg
+Lamaluce_txt.jpg
+LAnfibiante.jpg
+LAnfibiante_txt.jpg
+Magigoliere.jpg
+Magigoliere_txt.jpg
+Magmion.jpg
+Magmion_txt.jpg
+Mammuth.jpg
+Mammuth_txt.jpg
+Megamante.jpg
+Megamante_txt.jpg
+Megamoloch.jpg
+Megamoloch_txt.jpg
+Monoculante.jpg
+Monoculante_txt.jpg
+Mordiveleno.jpg
+Mordiveleno_txt.jpg
+Neonolmo.jpg
+Neonolmo_txt.jpg
+Obscurio.jpg
+Obscurio_txt.jpg
+Onirikus.jpg
+Onirikus_txt.jpg
+Picchiatore.jpg
+Picchiatore_txt.jpg
+Quercus.jpg
+Quercus_txt.jpg
+Radius.jpg
+Radius_txt.jpg
+Rebertz.jpg
+Rebertz_txt.jpg
+Sbavion.jpg
+Sbavion_txt.jpg
+SignoreDellaForesta.jpg
+SignoreDellaForesta_txt.jpg
+SignoreDellaLuce.jpg
+SignoreDellaLuce_txt.jpg
+SignoreDellAria.jpg
+SignoreDellAria_txt.jpg
+SignoreDellaTerra.jpg
+SignoreDellaTerra_txt.jpg
+SignoreDelMare.jpg
+SignoreDelMare_txt.jpg
+SolarDrill.jpg
+SolarDrill_txt.jpg
+Sonorcante.jpg
+Sonorcante_txt.jpg
+Strasirgius.jpg
+Strasirgius_txt.jpg
+Superstellante.jpg
+Superstellante_txt.jpg
+Velocirondor.jpg
+Velocirondor_txt.jpg
+              90 archivos      4.828.486 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Gormiti/Titanium/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Aerolitex.jpg
+Armageddon.jpg
+Birostris.jpg
+Brancicante.jpg
+Cefalante.jpg
+Cinghios.jpg
+Diamanticon.jpg
+Exiron.jpg
+Faunus.jpg
+Franius.jpg
+Gorgorribile.jpg
+Gorkon.jpg
+Graculor.jpg
+Gridoscuro.jpg
+Illuminator.jpg
+Incubonero.jpg
+Iperipnopotamo.jpg
+Ipnoticon.jpg
+Lamaluce.jpg
+LAnfibiante.jpg
+Magigoliere.jpg
+Magmion.jpg
+Mammuth.jpg
+Megamante.jpg
+Megamoloch.jpg
+mini_Aire.jpg
+mini_Bosque.jpg
+mini_Luminor.jpg
+mini_Mar.jpg
+mini_Obscurio.jpg
+mini_Tierra.jpg
+Monoculante.jpg
+Mordiveleno.jpg
+Neonolmo.jpg
+Obscurio.jpg
+Onirikus.jpg
+Picchiatore.jpg
+Quercus.jpg
+Radius.jpg
+Rebertz.jpg
+Sbavion.jpg
+SignoreDellaForesta.jpg
+SignoreDellaLuce.jpg
+SignoreDellAria.jpg
+SignoreDellaTerra.jpg
+SignoreDelMare.jpg
+SolarDrill.jpg
+Sonorcante.jpg
+Strasirgius.jpg
+Superstellante.jpg
+Velocirondor.jpg
+              51 archivos      1.555.879 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Heroes
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+x_cole.jpg
+               1 archivos         48.346 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Heroes/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+academy-djinn.jpg
+academy-fenix.jpg
+academy-mago.jpg
+academy-nadia.jpg
+academy-rakshasa.jpg
+academy-titan.jpg
+haven-angel.jpg
+haven-caballero.jpg
+haven-godric.jpg
+haven-grifo.jpg
+haven-guardian.jpg
+haven-sacerdotisa.jpg
+inferno-aidan.jpg
+inferno-brujo.jpg
+inferno-caballo.jpg
+inferno-diablo.jpg
+inferno-senorabismo.jpg
+inferno-succubus.jpg
+necropolis-caballero.jpg
+necropolis-dragon.jpg
+necropolis-espectro.jpg
+necropolis-fantasma.jpg
+necropolis-fiona.jpg
+necropolis-vampiro.jpg
+silvan-anwen.jpg
+silvan-ciervoelfico.jpg
+silvan-dragon.jpg
+silvan-druida.jpg
+silvan-treant.jpg
+silvan-unicornio.jpg
+              30 archivos        831.365 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Heroes/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+academy-canica.jpg
+academy-djinn.jpg
+academy-fenix.jpg
+academy-mago.jpg
+academy-nadia.jpg
+academy-rakshasa.jpg
+academy-titan.jpg
+haven-angel.jpg
+haven-caballero.jpg
+haven-canica.jpg
+haven-godric.jpg
+haven-grifo.jpg
+haven-guardian.jpg
+haven-sacerdotisa.jpg
+inferno-aidan.jpg
+inferno-brujo.jpg
+inferno-caballo.jpg
+inferno-canica.jpg
+inferno-diablo.jpg
+inferno-senorabismo.jpg
+inferno-succubus.jpg
+necropolis-caballero.jpg
+necropolis-canica.jpg
+necropolis-dragon.jpg
+necropolis-espectro.jpg
+necropolis-fantasma.jpg
+necropolis-fiona.jpg
+necropolis-vampiro.jpg
+silvan-anwen.jpg
+silvan-canica.jpg
+silvan-ciervoelfico.jpg
+silvan-dragon.jpg
+silvan-druida.jpg
+silvan-treant.jpg
+silvan-unicornio.jpg
+              35 archivos        810.627 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/HeroesBattledisk
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          discos
+11/01/2024  18:20    <DIR>          figuras
+11/01/2024  18:20    <DIR>          stikers
+11/01/2024  18:20    <DIR>          tarjetas
+x_cole.jpg
+               1 archivos         85.731 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/HeroesBattledisk/discos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          nombre
+11/01/2024  18:20    <DIR>          puntos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/HeroesBattledisk/discos/nombre
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+              40 archivos      2.713.882 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/HeroesBattledisk/discos/puntos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+17.png
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+22.png
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+30.png
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+              43 archivos      2.237.999 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/HeroesBattledisk/figuras
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+              40 archivos      1.181.021 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/HeroesBattledisk/stikers
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+              39 archivos      1.365.110 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/HeroesBattledisk/tarjetas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          Anverso
+11/01/2024  18:20    <DIR>          Reverso
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/HeroesBattledisk/tarjetas/Anverso
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+              40 archivos      2.198.850 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/HeroesBattledisk/tarjetas/Reverso
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+              40 archivos      3.544.089 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Insectos
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+x_cole.jpg
+               1 archivos         23.680 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Insectos/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Aracron.jpg
+Arclax.jpg
+Blodo.jpg
+Bulboran.jpg
+Burox.jpg
+Escarpion.jpg
+Estor.jpg
+Exnet.jpg
+Exo.jpg
+Flaxon.jpg
+Genbak.jpg
+Gigaroc.jpg
+Gigatak.jpg
+Gresok.jpg
+Hotex.jpg
+Kelcer.jpg
+Krantan.jpg
+Mantop.jpg
+Megerop.jpg
+Minok.jpg
+Morax.jpg
+Sarion.jpg
+Scordo.jpg
+Shiper.jpg
+Soco.jpg
+Spike.jpg
+Teston.jpg
+Xcarion.jpg
+Xeron.jpg
+Zoxo.jpg
+              30 archivos      2.119.715 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Insectos/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+Aracron.jpg
+Arclax.jpg
+Blodo.jpg
+Bulboran.jpg
+Burox.jpg
+Escarpion.jpg
+Estor.jpg
+Exnet.jpg
+Exo.jpg
+Flaxon.jpg
+Genbak.jpg
+Gigaroc.jpg
+Gigatak.jpg
+Gresok.jpg
+Hotex.jpg
+Kelcer.jpg
+Krantan.jpg
+Mantop.jpg
+Megerop.jpg
+Minok.jpg
+Morax.jpg
+Sarion.jpg
+Scordo.jpg
+Shiper.jpg
+Soco.jpg
+Spike.jpg
+Teston.jpg
+Xcarion.jpg
+Xeron.jpg
+Zoxo.jpg
+              30 archivos        688.465 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals
+
+11/01/2024  18:20    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          Comansi
+11/01/2024  18:20    <DIR>          DO
+11/01/2024  18:20    <DIR>          IMCToys
+11/01/2024  18:20    <DIR>          NA
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/Comansi
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/Comansi/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+1_01.jpg
+1_02.jpg
+1_03.jpg
+1_04.jpg
+1_05.jpg
+1_06.jpg
+1_07.jpg
+1_08.jpg
+1_09.jpg
+1_10.jpg
+1_11.jpg
+1_12.jpg
+1_13.jpg
+1_14.jpg
+1_15.jpg
+1_16.jpg
+2_01.jpg
+2_02.jpg
+2_03.jpg
+2_04.jpg
+2_05.jpg
+2_06.jpg
+2_07.jpg
+2_08.jpg
+2_09.jpg
+2_10.jpg
+2_11.jpg
+2_12.jpg
+              28 archivos        872.181 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/DO
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+Invizimals_DO.jpg
+               1 archivos         57.173 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/DO/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+099.jpg
+100.jpg
+101.jpg
+102.jpg
+103.jpg
+104.jpg
+105.jpg
+106.jpg
+107.jpg
+108.jpg
+109.jpg
+110.jpg
+111.jpg
+112.jpg
+113.jpg
+114.jpg
+115.jpg
+116.jpg
+117.jpg
+118.jpg
+119.jpg
+120.jpg
+121.jpg
+122.jpg
+123.jpg
+124.jpg
+125.jpg
+126.jpg
+127.jpg
+128.jpg
+129.jpg
+130.jpg
+131.jpg
+132.jpg
+133.jpg
+134.jpg
+135.jpg
+136.jpg
+137.jpg
+138.jpg
+139.jpg
+140.jpg
+141.jpg
+142.jpg
+143.jpg
+144.jpg
+145.jpg
+146.jpg
+147.jpg
+148.jpg
+149.jpg
+150.jpg
+151.jpg
+152.jpg
+153.jpg
+154.jpg
+155.jpg
+156.jpg
+157.jpg
+158.jpg
+159.jpg
+160.jpg
+161.jpg
+162.jpg
+163.jpg
+164.jpg
+165.jpg
+166.jpg
+167.jpg
+168.jpg
+169.jpg
+170.jpg
+171.jpg
+172.jpg
+173.jpg
+174.jpg
+175.jpg
+176.jpg
+177.jpg
+178.jpg
+179.jpg
+180.jpg
+181.jpg
+182.jpg
+183.jpg
+184.jpg
+185.jpg
+186.jpg
+187.jpg
+188.jpg
+189.jpg
+190.jpg
+191.jpg
+192.jpg
+193.jpg
+194.jpg
+195.jpg
+196.jpg
+197.jpg
+198.jpg
+199.jpg
+200.jpg
+201.jpg
+202.jpg
+203.jpg
+204.jpg
+205.jpg
+206.jpg
+207.jpg
+208.jpg
+209.jpg
+210.jpg
+211.jpg
+212.jpg
+213.jpg
+214.jpg
+215.jpg
+216.jpg
+217.jpg
+218.jpg
+219.jpg
+220.jpg
+221.jpg
+222.jpg
+223.jpg
+224.jpg
+225.jpg
+226.jpg
+227.jpg
+228.jpg
+229.jpg
+230.jpg
+231.jpg
+232.jpg
+233.jpg
+234.jpg
+235.jpg
+236.jpg
+237.jpg
+238.jpg
+239.jpg
+240.jpg
+241.jpg
+242.jpg
+243.jpg
+244.jpg
+245.jpg
+246.jpg
+247.jpg
+248.jpg
+249.jpg
+250.jpg
+251.jpg
+252.jpg
+253.jpg
+254.jpg
+255.jpg
+256.jpg
+257.jpg
+258.jpg
+259.jpg
+260.jpg
+261.jpg
+262.jpg
+263.jpg
+264.jpg
+265.jpg
+266.jpg
+267.jpg
+268.jpg
+269.jpg
+270.jpg
+271.jpg
+272.jpg
+273.jpg
+274.jpg
+275.jpg
+276.jpg
+277.jpg
+278.jpg
+279.jpg
+280.jpg
+281.jpg
+282.jpg
+283.jpg
+284.jpg
+285.jpg
+286.jpg
+287.jpg
+288.jpg
+289.jpg
+290.jpg
+291.jpg
+292.jpg
+293.jpg
+294.jpg
+295.jpg
+296.jpg
+297.jpg
+298.jpg
+299.jpg
+300.jpg
+301.jpg
+302.jpg
+303.jpg
+304.jpg
+305.jpg
+306.jpg
+307.jpg
+308.jpg
+309.jpg
+310.jpg
+311.jpg
+312.jpg
+313.jpg
+314.jpg
+315.jpg
+316.jpg
+317.jpg
+318.jpg
+319.jpg
+320.jpg
+321.jpg
+322.jpg
+323.jpg
+324.jpg
+325.jpg
+326.jpg
+327.jpg
+328.jpg
+329.jpg
+330.jpg
+331.jpg
+332.jpg
+333.jpg
+334.jpg
+335.jpg
+336.jpg
+337.jpg
+338.jpg
+339.jpg
+340.jpg
+341.jpg
+342.jpg
+343.jpg
+344.jpg
+345.jpg
+346.jpg
+347.jpg
+348.jpg
+349.jpg
+350.jpg
+351.jpg
+352.jpg
+353.jpg
+354.jpg
+355.jpg
+356.jpg
+357.jpg
+358.jpg
+359.jpg
+360.jpg
+361.jpg
+362.jpg
+363.jpg
+364.jpg
+365.jpg
+366.jpg
+367.jpg
+368.jpg
+369.jpg
+370.jpg
+371.jpg
+372.jpg
+373.jpg
+374.jpg
+375.jpg
+376.jpg
+377.jpg
+378.jpg
+379.jpg
+380.jpg
+381.jpg
+382.jpg
+383.jpg
+384.jpg
+385.jpg
+386.jpg
+387.jpg
+388.jpg
+389.jpg
+390.jpg
+391.jpg
+392.jpg
+393.jpg
+394.jpg
+395.jpg
+396.jpg
+397.jpg
+398.jpg
+399.jpg
+400.jpg
+401.jpg
+402.jpg
+403.jpg
+404.jpg
+405.jpg
+406.jpg
+407.jpg
+408.jpg
+409.jpg
+410.jpg
+411.jpg
+412.jpg
+413.jpg
+414.jpg
+415.jpg
+416.jpg
+417.jpg
+418.jpg
+419.jpg
+420.jpg
+421.jpg
+422.jpg
+423.jpg
+424.jpg
+425.jpg
+426.jpg
+427.jpg
+428.jpg
+429.jpg
+430.jpg
+431.jpg
+432.jpg
+433.jpg
+434.jpg
+435.jpg
+436.jpg
+437.jpg
+438.jpg
+439.jpg
+440.jpg
+441.jpg
+442.jpg
+443.jpg
+444.jpg
+445.jpg
+446.jpg
+447.jpg
+448.jpg
+449.jpg
+450.jpg
+451.jpg
+452.jpg
+453.jpg
+454.jpg
+455.jpg
+456.jpg
+457.jpg
+458.jpg
+459.jpg
+460.jpg
+461.jpg
+462.jpg
+463.jpg
+464.jpg
+465.jpg
+466.jpg
+467.jpg
+468.jpg
+469.jpg
+470.jpg
+X01.jpg
+X02.jpg
+X03.jpg
+X04.jpg
+X05.jpg
+X06.jpg
+X07.jpg
+X08.jpg
+X09.jpg
+X10.jpg
+             480 archivos     19.246.429 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/IMCToys
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+11/01/2024  18:20    <DIR>          fotos
+11/01/2024  18:20    <DIR>          iconos
+Invizimals_IMC.jpg
+               1 archivos        723.758 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/IMCToys/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+f_01.jpg
+f_02.jpg
+f_03.jpg
+f_04.jpg
+f_05.jpg
+f_06.jpg
+f_07.jpg
+f_08.jpg
+f_09.jpg
+f_10.jpg
+f_11.jpg
+f_12.jpg
+f_13.jpg
+f_14.jpg
+f_15.jpg
+f_16.jpg
+f_17.jpg
+f_18.jpg
+f_19.jpg
+f_20.jpg
+f_21.jpg
+f_22.jpg
+f_23.jpg
+f_24.jpg
+r_01.jpg
+r_02.jpg
+r_03.jpg
+r_04.jpg
+r_05.jpg
+r_06.jpg
+r_07.jpg
+r_08.jpg
+r_09.jpg
+r_10.jpg
+r_11.jpg
+r_12.jpg
+r_13.jpg
+r_14.jpg
+r_15.jpg
+r_16.jpg
+r_17.jpg
+r_18.jpg
+r_19.jpg
+r_20.jpg
+r_21.jpg
+r_22.jpg
+r_23.jpg
+r_24.jpg
+              48 archivos      1.667.822 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/IMCToys/fotos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+              24 archivos      1.418.633 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/IMCToys/iconos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+f_01.jpg
+f_02.jpg
+f_03.jpg
+f_04.jpg
+f_05.jpg
+f_06.jpg
+f_07.jpg
+f_08.jpg
+f_09.jpg
+f_10.jpg
+f_11.jpg
+f_12.jpg
+f_13.jpg
+f_14.jpg
+f_15.jpg
+f_16.jpg
+f_17.jpg
+f_18.jpg
+f_19.jpg
+f_20.jpg
+f_21.jpg
+f_22.jpg
+f_23.jpg
+f_24.jpg
+r_01.jpg
+r_02.jpg
+r_03.jpg
+r_04.jpg
+r_05.jpg
+r_06.jpg
+r_07.jpg
+r_08.jpg
+r_09.jpg
+r_10.jpg
+r_11.jpg
+r_12.jpg
+r_13.jpg
+r_14.jpg
+r_15.jpg
+r_16.jpg
+r_17.jpg
+r_18.jpg
+r_19.jpg
+r_20.jpg
+r_21.jpg
+r_22.jpg
+r_23.jpg
+r_24.jpg
+              72 archivos      1.054.846 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/NA
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          cartas
+Invizimals_NA.jpg
+               1 archivos         71.043 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Invizimals/NA/cartas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+099.jpg
+100.jpg
+101.jpg
+102.jpg
+103.jpg
+104.jpg
+105.jpg
+106.jpg
+107.jpg
+108.jpg
+109.jpg
+110.jpg
+111.jpg
+112.jpg
+113.jpg
+114.jpg
+115.jpg
+116.jpg
+117.jpg
+118.jpg
+119.jpg
+120.jpg
+121.jpg
+122.jpg
+123.jpg
+124.jpg
+125.jpg
+126.jpg
+127.jpg
+128.jpg
+129.jpg
+130.jpg
+131.jpg
+132.jpg
+133.jpg
+134.jpg
+135.jpg
+136.jpg
+137.jpg
+138.jpg
+139.jpg
+140.jpg
+141.jpg
+142.jpg
+143.jpg
+144.jpg
+145.jpg
+146.jpg
+147.jpg
+148.jpg
+149.jpg
+150.jpg
+151.jpg
+152.jpg
+153.jpg
+154.jpg
+155.jpg
+156.jpg
+157.jpg
+158.jpg
+159.jpg
+160.jpg
+161.jpg
+162.jpg
+163.jpg
+164.jpg
+165.jpg
+166.jpg
+167.jpg
+168.jpg
+169.jpg
+170.jpg
+171.jpg
+172.jpg
+173.jpg
+174.jpg
+175.jpg
+176.jpg
+177.jpg
+178.jpg
+179.jpg
+180.jpg
+181.jpg
+182.jpg
+183.jpg
+184.jpg
+185.jpg
+186.jpg
+187.jpg
+188.jpg
+189.jpg
+190.jpg
+191.jpg
+192.jpg
+193.jpg
+194.jpg
+195.jpg
+196.jpg
+197.jpg
+198.jpg
+199.jpg
+200.jpg
+201.jpg
+202.jpg
+203.jpg
+204.jpg
+205.jpg
+206.jpg
+207.jpg
+208.jpg
+209.jpg
+210.jpg
+211.jpg
+212.jpg
+213.jpg
+214.jpg
+215.jpg
+216.jpg
+217.jpg
+218.jpg
+219.jpg
+220.jpg
+221.jpg
+222.jpg
+223.jpg
+224.jpg
+225.jpg
+226.jpg
+227.jpg
+228.jpg
+229.jpg
+230.jpg
+231.jpg
+232.jpg
+233.jpg
+234.jpg
+235.jpg
+236.jpg
+237.jpg
+238.jpg
+239.jpg
+240.jpg
+241.jpg
+242.jpg
+243.jpg
+244.jpg
+245.jpg
+246.jpg
+247.jpg
+248.jpg
+249.jpg
+250.jpg
+251.jpg
+252.jpg
+253.jpg
+254.jpg
+255.jpg
+256.jpg
+257.jpg
+258.jpg
+259.jpg
+260.jpg
+261.jpg
+262.jpg
+263.jpg
+264.jpg
+265.jpg
+266.jpg
+267.jpg
+268.jpg
+269.jpg
+270.jpg
+271.jpg
+272.jpg
+273.jpg
+274.jpg
+275.jpg
+276.jpg
+277.jpg
+278.jpg
+279.jpg
+280.jpg
+281.jpg
+282.jpg
+283.jpg
+284.jpg
+285.jpg
+286.jpg
+287.jpg
+288.jpg
+289.jpg
+290.jpg
+291.jpg
+292.jpg
+293.jpg
+294.jpg
+295.jpg
+296.jpg
+297.jpg
+298.jpg
+299.jpg
+300.jpg
+301.jpg
+302.jpg
+303.jpg
+304.jpg
+305.jpg
+306.jpg
+307.jpg
+308.jpg
+309.jpg
+310.jpg
+311.jpg
+312.jpg
+313.jpg
+314.jpg
+315.jpg
+316.jpg
+317.jpg
+318.jpg
+319.jpg
+320.jpg
+321.jpg
+322.jpg
+323.jpg
+324.jpg
+325.jpg
+326.jpg
+327.jpg
+328.jpg
+329.jpg
+330.jpg
+331.jpg
+332.jpg
+333.jpg
+334.jpg
+335.jpg
+336.jpg
+337.jpg
+338.jpg
+339.jpg
+340.jpg
+341.jpg
+342.jpg
+343.jpg
+344.jpg
+345.jpg
+346.jpg
+347.jpg
+348.jpg
+349.jpg
+350.jpg
+351.jpg
+352.jpg
+353.jpg
+354.jpg
+355.jpg
+356.jpg
+357.jpg
+358.jpg
+359.jpg
+360.jpg
+361.jpg
+362.jpg
+363.jpg
+364.jpg
+365.jpg
+366.jpg
+367.jpg
+368.jpg
+369.jpg
+370.jpg
+371.jpg
+372.jpg
+373.jpg
+374.jpg
+375.jpg
+376.jpg
+377.jpg
+378.jpg
+379.jpg
+380.jpg
+381.jpg
+382.jpg
+383.jpg
+384.jpg
+385.jpg
+386.jpg
+387.jpg
+388.jpg
+389.jpg
+390.jpg
+391.jpg
+392.jpg
+393.jpg
+394.jpg
+395.jpg
+396.jpg
+397.jpg
+398.jpg
+399.jpg
+400.jpg
+401.jpg
+402.jpg
+403.jpg
+404.jpg
+405.jpg
+406.jpg
+407.jpg
+408.jpg
+409.jpg
+410.jpg
+411.jpg
+412.jpg
+413.jpg
+414.jpg
+415.jpg
+416.jpg
+417.jpg
+418.jpg
+419.jpg
+420.jpg
+X01.jpg
+X02.jpg
+X03.jpg
+X04.jpg
+X05.jpg
+X06.jpg
+X07.jpg
+X08.jpg
+X09.jpg
+X10.jpg
+X11.jpg
+X12.jpg
+             432 archivos     62.323.762 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:20    <DIR>          City
+11/01/2024  18:20    <DIR>          Creator
+11/01/2024  18:20    <DIR>          Juniors
+LegoElpaisInformacion.jpg
+LEGO_eLpais_10_Entregas.jpg
+LEGO_eLpais_10_Entregas_reducida.jpg
+LEGO_Historia_De_Los_Logos.jpg
+11/01/2024  18:20    <DIR>          Minifigures
+11/01/2024  18:20    <DIR>          NexoKnights
+11/01/2024  18:21    <DIR>          Ninjago
+11/01/2024  18:21    <DIR>          StarWars
+11/01/2024  18:21    <DIR>          Technic
+               4 archivos        521.560 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/City
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+LegoCityInformacion.jpg
+Lego_07732_caja.jpg
+Lego_07732_foto.jpg
+Lego_30346_caja.jpg
+Lego_30346_foto.jpg
+Lego_30347_caja.jpg
+Lego_30347_foto.jpg
+Lego_30348_caja.jpg
+Lego_30348_foto.jpg
+Lego_30349_caja.jpg
+Lego_30349_foto.jpg
+              11 archivos        547.752 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/Creator
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+LegoCreatorInformacion.jpg
+Lego_30471_caja.jpg
+Lego_30471_foto.jpg
+Lego_30472_caja.jpg
+Lego_30472_foto.jpg
+Lego_40220_caja.jpg
+Lego_40220_foto.jpg
+               7 archivos        602.623 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/Juniors
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+LegoJuniorsInformacion.jpg
+Lego_30473_caja.jpg
+Lego_30473_foto.jpg
+               3 archivos        148.055 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/Minifigures
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+LegoMinifiguresInformacion.jpg
+minifigures_13_01.jpg
+minifigures_13_02.jpg
+minifigures_13_03.jpg
+minifigures_13_04.jpg
+minifigures_13_05.jpg
+minifigures_13_06.jpg
+minifigures_13_07.jpg
+minifigures_13_08.jpg
+minifigures_13_09.jpg
+minifigures_13_10.jpg
+minifigures_13_11.jpg
+minifigures_13_12.jpg
+minifigures_13_13.jpg
+minifigures_13_14.jpg
+minifigures_13_15.jpg
+minifigures_13_16.jpg
+minifigures_13_serie.jpg
+minifigures_15_11.jpg
+minifigures_15_15.jpg
+minifigures_15_serie.jpg
+minifigures_16_04.JPG
+minifigures_16_serie.jpg
+minifigures_Disney2016_18.jpg
+minifigures_Disney2016_serie.jpg
+              25 archivos      1.869.473 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/NexoKnights
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+LegoNexoKnightsInformacion.jpg
+Lego_30373_caja.jpg
+Lego_30373_foto.jpg
+11/01/2024  18:20    <DIR>          Revista
+               3 archivos        151.980 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/NexoKnights/Revista
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+11/01/2024  18:20    <DIR>          Portadas
+11/01/2024  18:20    <DIR>          Regalos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/NexoKnights/Revista/Portadas
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+              11 archivos        968.960 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/NexoKnights/Revista/Regalos
+
+11/01/2024  18:20    <DIR>          .
+11/01/2024  18:20    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+              11 archivos      1.108.975 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/Ninjago
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          Cromos
+Lego_30421_caja.jpg
+Lego_30421_foto.jpg
+Lego_30422_caja.jpg
+Lego_30422_foto.jpg
+Lego_70601_caja.jpg
+Lego_70601_foto.jpg
+Lego_70603_caja.jpg
+Lego_70603_foto.jpg
+LEGO_Ninjago_Informacion.jpg
+LEGO_Ninjago_Informacion.png
+NinjagoEdicionLimitada.jpg
+Reglas_1.jpg
+Reglas_2.jpg
+11/01/2024  18:21    <DIR>          Revista
+              13 archivos        614.632 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/Ninjago/Cromos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+099.jpg
+100.jpg
+101.jpg
+102.jpg
+103.jpg
+104.jpg
+105.jpg
+106.jpg
+107.jpg
+108.jpg
+109.jpg
+110.jpg
+111.jpg
+112.jpg
+113.jpg
+114.jpg
+115.jpg
+116.jpg
+117.jpg
+118.jpg
+119.jpg
+120.jpg
+121.jpg
+122.jpg
+123.jpg
+124.jpg
+125.jpg
+126.jpg
+127.jpg
+128.jpg
+129.jpg
+130.jpg
+131.jpg
+132.jpg
+133.jpg
+134.jpg
+135.jpg
+136.jpg
+137.jpg
+138.jpg
+139.jpg
+140.jpg
+141.jpg
+142.jpg
+143.jpg
+144.jpg
+145.jpg
+146.jpg
+147.jpg
+148.jpg
+149.jpg
+150.jpg
+151.jpg
+152.jpg
+153.jpg
+154.jpg
+155.jpg
+156.jpg
+157.jpg
+158.jpg
+159.jpg
+160.jpg
+161.jpg
+162.jpg
+163.jpg
+164.jpg
+165.jpg
+166.jpg
+167.jpg
+168.jpg
+169.jpg
+170.jpg
+171.jpg
+172.jpg
+173.jpg
+174.jpg
+175.jpg
+176.jpg
+177.jpg
+178.jpg
+179.jpg
+180.jpg
+Archivador.jpg
+LE1.jpg
+LE2.jpg
+LE3.jpg
+LE4.jpg
+LE5.jpg
+LE6.jpg
+LE7.jpg
+LE8.jpg
+LE9.jpg
+Sobre_1.jpg
+Sobre_2.jpg
+Sobre_3.jpg
+             193 archivos      8.504.622 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/Ninjago/Revista
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          Portadas
+11/01/2024  18:21    <DIR>          Regalos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/Ninjago/Revista/Portadas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+              15 archivos      7.085.288 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/Ninjago/Revista/Regalos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.JPG
+15.jpg
+              14 archivos      1.419.592 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/StarWars
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          Advent
+LegoStarWarsInformacion.jpg
+Lego_75028_caja.jpg
+Lego_75028_foto.jpg
+Lego_75029_caja.jpg
+Lego_75029_foto.jpg
+Lego_75030_caja.jpg
+Lego_75030_foto.jpg
+Lego_75031_caja.jpg
+Lego_75031_foto.jpg
+Lego_75032_caja.jpg
+Lego_75032_foto.jpg
+Lego_75033_caja.jpg
+Lego_75033_foto.jpg
+Lego_75036_caja.jpg
+Lego_75036_foto.jpg
+Lego_75072_caja.jpg
+Lego_75072_foto.jpg
+Lego_75073_caja.jpg
+Lego_75073_foto.jpg
+Lego_75074_caja.jpg
+Lego_75074_foto.jpg
+Lego_75075_caja.jpg
+Lego_75075_foto.jpg
+Lego_75076_caja.jpg
+Lego_75076_foto.jpg
+Lego_75077_caja.jpg
+Lego_75077_foto.jpg
+Lego_75079_caja.jpg
+Lego_75079_foto.jpg
+Lego_75089_caja.jpg
+Lego_75089_foto.jpg
+Lego_75092_caja.jpg
+Lego_75092_foto.jpg
+Lego_75100_caja.jpg
+Lego_75100_foto.jpg
+Lego_75125_caja.jpg
+Lego_75126_caja.jpg
+Lego_75126_foto.jpg
+Lego_75127_caja.jpg
+Lego_75127_foto.jpg
+Lego_75128_caja.jpg
+Lego_75129_caja.jpg
+Lego_75130_caja.jpg
+Lego_75134_caja.jpg
+Lego_75136_caja.jpg
+Lego_75136_foto.jpg
+Lego_75146_caja.jpg
+Lego_75146_caja2.jpg
+Lego_SobreCartas.jpg
+11/01/2024  18:21    <DIR>          Revista
+              49 archivos      2.824.058 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/StarWars/Advent
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+Calendar.jpg
+              25 archivos      1.863.210 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/StarWars/Revista
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          Portadas
+11/01/2024  18:21    <DIR>          Regalos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/StarWars/Revista/Portadas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+              38 archivos     15.816.569 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/StarWars/Revista/Regalos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.JPG
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.JPG
+38.jpg
+              37 archivos      3.207.487 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Lego/Technic
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+LegoTechnicInformacion.jpg
+Lego_42033_caja.jpg
+Lego_42033_foto.jpg
+               3 archivos        148.570 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/PhineasyFerb
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/PhineasyFerb/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+1.jpg
+2.jpg
+3.jpg
+4.jpg
+5.jpg
+6.jpg
+7.jpg
+8.jpg
+               8 archivos        183.203 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:21    <DIR>          BotiLocos_Pou
+11/01/2024  18:21    <DIR>          Bromas
+11/01/2024  18:21    <DIR>          Espias
+11/01/2024  18:21    <DIR>          FanBoyChumChum
+11/01/2024  18:21    <DIR>          Gormiti
+11/01/2024  18:21    <DIR>          Gorrocoptero
+11/01/2024  18:21    <DIR>          HoraDeAventuras
+11/01/2024  18:21    <DIR>          Hormiguero
+11/01/2024  18:21    <DIR>          Monsters
+11/01/2024  18:21    <DIR>          Pirata
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/BotiLocos_Pou
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/BotiLocos_Pou/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+Pou_1.jpg
+Pou_2.jpg
+Pou_3.jpg
+Pou_4.jpg
+Pou_5.jpg
+               5 archivos        780.504 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Bromas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          Fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Bromas/Fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+Clavo.jpg
+Dedo.jpg
+Herida.jpg
+Linterna.jpg
+Moco.jpg
+Moscon.jpg
+Ojo.jpg
+Tarantula.jpg
+Tattoos.jpg
+               9 archivos        286.063 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Espias
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Espias/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+               9 archivos        592.556 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/FanBoyChumChum
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+FanBoyChumChum.png
+FanBoyChumChum_Logo.jpg
+11/01/2024  18:21    <DIR>          fotos
+               2 archivos        180.292 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/FanBoyChumChum/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+Boog.jpg
+Chumchum.jpg
+Chumchum_Lenguafuera.jpg
+Fanboy.jpg
+Fanboy_silvando.jpg
+Kyle.jpg
+Man-Arctica.jpg
+Profesor.jpg
+Yo.jpg
+               9 archivos        221.092 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Gormiti
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Gormiti/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+bombos.jpg
+carbon_horrorprofundo_1_delante.jpg
+carbon_horrorprofundo_1_trasera.jpg
+carbon_horrorprofundo_2_delante.jpg
+carbon_horrorprofundo_2_trasera.jpg
+carbon_ni�os_1_delante.jpg
+carbon_ni�os_1_trasera.jpg
+carbon_se�ortierra_1_delante.jpg
+carbon_se�ortierra_1_trasera.jpg
+horrorprofundo.jpg
+lavion.jpg
+magmion.jpg
+senordelaire.jpg
+senordelatierra.jpg
+senordelbosque.jpg
+senordelmar.jpg
+terremoto.jpg
+              17 archivos        562.815 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Gorrocoptero
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Gorrocoptero/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+Doraemon.jpg
+Nobita.jpg
+Shizuka.jpg
+               3 archivos         70.877 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/HoraDeAventuras
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/HoraDeAventuras/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+Finn.jpg
+Jake.jpg
+Marceline.jpg
+PrincesaBultos.jpg
+PrincesaChicle.jpg
+ReyHielo.jpg
+               6 archivos        134.306 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Hormiguero
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Hormiguero/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+hormiguero01.jpg
+hormiguero02.jpg
+hormiguero03.jpg
+hormiguero04.jpg
+hormiguero05.jpg
+hormiguero06.jpg
+hormiguero07.jpg
+hormiguero08.jpg
+hormiguero09.jpg
+hormiguero10.jpg
+hormiguero11.jpg
+hormiguero12.jpg
+hormiguero13.jpg
+hormiguero14.jpg
+hormiguero15.jpg
+              15 archivos        589.135 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Monsters
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Monsters/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+alien.jpg
+bruja.jpg
+calavera.jpg
+ciclope.jpg
+fantasma.jpg
+franki.jpg
+mortis.jpg
+murcielago.jpg
+ni�aara�a.jpg
+               9 archivos        304.515 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Pirata
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Phoskitos/Pirata/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+Bandera.jpg
+Brillantes.jpg
+Calavera.jpg
+Cofre.jpg
+Garfio.jpg
+Mapa.jpg
+Moneda.jpg
+Pistola.jpg
+Sable.jpg
+               9 archivos        266.031 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:21    <DIR>          Chapas
+11/01/2024  18:21    <DIR>          Deporte
+11/01/2024  18:21    <DIR>          Dibujos
+11/01/2024  18:21    <DIR>          fotos
+(13).tif
+(14).tif
+(15).tif
+(16).tif
+(17).tif
+(18).tif
+(19).tif
+(20).tif
+(21).tif
+(8).tif
+11/01/2024  18:21    <DIR>          Marcas
+11/01/2024  18:21    <DIR>          Politica
+11/01/2024  18:21    <DIR>          Seguridad
+11/01/2024  18:21    <DIR>          Turismo
+11/01/2024  18:21    <DIR>          Varios
+              10 archivos    266.002.622 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Chapas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          Grandes
+11/01/2024  18:21    <DIR>          Medianas
+11/01/2024  18:21    <DIR>          Peque�as
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Chapas/Grandes
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+CG-001.jpg
+CG-002.jpg
+CG-003.jpg
+CG-004.jpg
+CG-005.jpg
+CG-006.jpg
+               6 archivos        178.068 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Chapas/Medianas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+CM-001.jpg
+CM-002.jpg
+CM-003.jpg
+CM-004.jpg
+CM-005.jpg
+CM-006.jpg
+CM-007.jpg
+CM-008.jpg
+CM-009.jpg
+CM-010.jpg
+              10 archivos        422.419 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Chapas/Peque�as
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+CP-001.jpg
+CP-002.jpg
+CP-003.jpg
+CP-004.jpg
+CP-005.jpg
+CP-006.jpg
+CP-007.jpg
+CP-008.jpg
+CP-009.jpg
+CP-010.jpg
+CP-011.jpg
+CP-012.jpg
+CP-013.jpg
+              13 archivos        419.030 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Deporte
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+DEP-001.jpg
+DEP-002.jpg
+DEP-003.jpg
+DEP-004.jpg
+DEP-005.jpg
+DEP-006.jpg
+               6 archivos        213.729 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Dibujos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Marcas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+MAR-001.jpg
+MAR-002.jpg
+MAR-003.jpg
+MAR-004.jpg
+MAR-005.jpg
+MAR-006.jpg
+MAR-007.jpg
+               7 archivos        285.297 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Politica
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+POL-001.jpg
+POL-002.jpg
+POL-003.jpg
+POL-004.jpg
+POL-005.jpg
+POL-006.jpg
+POL-007.jpg
+POL-008.jpg
+               8 archivos        271.539 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Seguridad
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+SEG-001.jpg
+SEG-002.jpg
+SEG-003.jpg
+SEG-004.jpg
+               4 archivos        121.694 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Turismo
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+TUR-001.jpg
+TUR-002.jpg
+TUR-003.jpg
+TUR-004.jpg
+               4 archivos        130.143 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pins/Varios
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+VAR-001.jpg
+VAR-002.jpg
+VAR-003.jpg
+VAR-004.jpg
+VAR-005.jpg
+VAR-006.jpg
+VAR-007.jpg
+VAR-008.jpg
+               8 archivos        274.697 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:21    <DIR>          Cajas
+11/01/2024  18:21    <DIR>          ColeccionPD
+11/01/2024  18:21    <DIR>          Figures
+11/01/2024  18:21    <DIR>          Revistas
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/Cajas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+Playmobil_3128.jpg
+Playmobil_3699.jpg
+Playmobil_4245.jpg
+Playmobil_4260.jpg
+Playmobil_4762.jpg
+Playmobil_4762_caja.jpg
+Playmobil_4763.jpg
+Playmobil_4768.jpg
+Playmobil_4783.jpg
+Playmobil_4789.jpg
+Playmobil_4838.jpg
+Playmobil_4841.jpg
+Playmobil_4871.jpg
+Playmobil_4873.jpg
+Playmobil_4933_caja.jpg
+Playmobil_4933_foto.jpg
+Playmobil_5157v.jpg
+Playmobil_5241.jpg
+Playmobil_5241_f.JPG
+Playmobil_5458v.jpg
+Playmobil_5515.jpg
+Playmobil_5515_f.JPG
+              22 archivos      1.280.701 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/ColeccionPD
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          Figuras
+11/01/2024  18:21    <DIR>          Portadas
+Reclamaci�nPlanetaTarjetas.txt
+               1 archivos            649 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/ColeccionPD/Figuras
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.JPG
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+50.jpg
+51.jpg
+52.jpg
+53.jpg
+54.jpg
+55.jpg
+56.jpg
+57.jpg
+58.jpg
+59.jpg
+60.jpg
+61.jpg
+62.jpg
+63.jpg
+64.jpg
+65.jpg
+66.JPG
+67.jpg
+68.jpg
+69.jpg
+70.JPG
+              70 archivos      7.626.051 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/ColeccionPD/Portadas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+50.jpg
+51.jpg
+52.jpg
+53.jpg
+54.jpg
+55.jpg
+56.jpg
+57.jpg
+58.jpg
+59.jpg
+60.jpg
+61.jpg
+62.jpg
+63.jpg
+64.jpg
+65.jpg
+66.jpg
+67.jpg
+68.jpg
+69.jpg
+70.jpg
+              70 archivos      5.073.445 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/Figures
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          2
+11/01/2024  18:21    <DIR>          6
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/Figures/2
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/Figures/2/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+              12 archivos        343.350 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/Figures/6
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/Figures/6/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+              12 archivos        340.749 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Playmobil/Revistas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+00_Foto1.jpg
+00_Foto2.jpg
+00_Revista.jpg
+01_Foto.jpg
+01_Revista.jpg
+01_Super4_Foto.jpg
+01_Super4_Revista.jpg
+02_Foto.jpg
+02_Revista.jpg
+02_Super4_Foto.JPG
+02_Super4_Revista.jpg
+03_Foto.jpg
+03_Revista.jpg
+04_Foto.jpg
+04_Revista.jpg
+05_Foto.jpg
+05_Revista.jpg
+06_Foto.jpg
+06_Revista.jpg
+07_Foto.jpg
+07_Revista.jpg
+08_Foto.jpg
+08_Revista.jpg
+09_Foto.jpg
+09_Revista.jpg
+10_Foto.jpg
+10_Revista.jpg
+              27 archivos      1.208.298 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+BW1_Booster_1.jpg
+BW1_Booster_2.jpg
+BW1_Booster_3.jpg
+BW1_Booster_4.jpg
+BW2_Booster_1.jpg
+BW2_Booster_2.jpg
+BW2_Booster_3.jpg
+BW2_Booster_4.jpg
+BW3_Booster_1.jpg
+BW3_Booster_2.jpg
+BW3_Booster_3.jpg
+BW3_Booster_4.jpg
+BW4_Booster_1.jpg
+BW4_Booster_2.jpg
+BW4_Booster_3.jpg
+BW4_Booster_4.jpg
+BW6_Booster_1.jpg
+BW6_Booster_2.jpg
+BW6_Booster_3.jpg
+BW6_Booster_4.jpg
+bw7_booster1.jpg
+bw7_booster2.jpg
+bw7_booster3.jpg
+bw7_booster4.jpg
+11/01/2024  18:21    <DIR>          fotos
+11/01/2024  18:21    <DIR>          Go
+11/01/2024  18:21    <DIR>          HappyMeal
+11/01/2024  18:21    <DIR>          MP
+11/01/2024  18:21    <DIR>          NB
+11/01/2024  18:21    <DIR>          NB_DM
+11/01/2024  18:21    <DIR>          NB_FE
+11/01/2024  18:21    <DIR>          NB_NV
+11/01/2024  18:21    <DIR>          NB_PD
+              24 archivos        474.287 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+B_025_Pikachu.jpg
+D_000_1_Ash.jpg
+D_000_2_Iris.jpg
+D_000_3_Cilan.jpg
+D_000_4_Jessie.jpg
+D_000_5_James.jpg
+D_025_Pikachu.jpg
+D_052_Meowth.jpg
+D_152_Chikorita.jpg
+D_154_Meganium.jpg
+D_155_Cyndaquil.jpg
+D_157_Typhlosion.jpg
+D_158_Totodile.jpg
+D_160_Feraligatr.jpg
+D_202_Wobbuffet.jpg
+D_207_Gligar.jpg
+D_208_Sterlix.jpg
+D_208_Sterlix_2.jpg
+D_214_Heracross.jpg
+D_218_Slugma.jpg
+D_222_Corsola.jpg
+D_224_Octillery.jpg
+D_228_Houndour.jpg
+D_237_Hitmontop.jpg
+D_239_Elekid.jpg
+D_240_Magby.jpg
+D_246_Larvitar.jpg
+D_495_Snivy.jpg
+D_497_Serperior.jpg
+D_498_Tepig.jpg
+D_498_Tepig_2.jpg
+D_501_Oshawott.jpg
+D_501_Oshawott_2.jpg
+D_503_Samurott.jpg
+D_504_Patrat.jpg
+D_505_Watchog.jpg
+D_511_Pansage.jpg
+D_513_Pansear.jpg
+D_515_Panpour.jpg
+D_517_Munna.jpg
+D_518_Musharna.jpg
+D_519_Pidove.jpg
+D_524_Roggenrola.jpg
+D_527_Woobat.jpg
+D_529_Drillbur.jpg
+D_540_Sewaddle.jpg
+D_541_Swadloon.jpg
+D_551_Sandile.jpg
+D_554_Darumaka.jpg
+D_557_Dwebble.jpg
+D_559_Scraggy.jpg
+D_568_Trubbish.jpg
+D_570_Zorua.jpg
+D_571_Zoroark.jpg
+D_572_Minccino.jpg
+D_587_Emolga.jpg
+D_592_Frillish.jpg
+D_594_Alomomola.jpg
+D_596_Galvantula.jpg
+D_599_Klink.jpg
+D_610_Axew.jpg
+D_643_Reshiram.jpg
+D_643_Reshiram_Fuego.jpg
+D_643_Reshiram_G.jpg
+D_644_Zekrom.jpg
+D_644_Zekrom_G.jpg
+D_644_Zekrom_P.jpg
+F_383_Groudon.jpg
+F_499_Pignite.jpg
+F_587_Emolga.jpg
+R_077_Ponyta.jpg
+R_156_Quilava.jpg
+R_494_Victini.jpg
+R_496_Servine.jpg
+R_501_Oshawott.jpg
+R_502_Dewott.jpg
+R_503_Samurott.jpg
+R_505_Watchog.jpg
+R_507_Herdier.jpg
+R_508_Stoutland.jpg
+R_509_Purrloin.jpg
+R_510_Liepard.jpg
+R_511_Pansage.jpg
+R_512_Simisage.jpg
+R_513_Pansear.jpg
+R_515_Panpour.jpg
+R_516_Simipour.jpg
+R_517_Munna.jpg
+R_518_Musharna.jpg
+R_519_Pidove.jpg
+R_520_Tranquill.jpg
+R_526_Gigalith.jpg
+R_527_Woobat.jpg
+R_530_Excadrill.jpg
+R_531_Audino.jpg
+R_532_Timburr.jpg
+R_533_Gurdurr.jpg
+R_534_Conkeldurr.jpg
+R_537_Seismitoad.jpg
+R_538_Throh.jpg
+R_543_Venipede.jpg
+R_545_Scolipede.jpg
+R_546_Cottonee.jpg
+R_551_Sandile.jpg
+R_554_Darumaka.jpg
+R_555_Darmanitan.jpg
+R_560_Scrafty.jpg
+R_562_Yamask.jpg
+R_566_Archen.jpg
+R_573_Cinccino.jpg
+R_574_Gothita.jpg
+R_575_Gothorita.jpg
+R_576_Gothitelle.jpg
+R_580_Ducklett.jpg
+R_581_Swanna.jpg
+R_585_Deerling.jpg
+R_586_Sawsbuck.jpg
+R_589_Escavalier.jpg
+R_595_Joltik.jpg
+R_596_Galvantula.jpg
+R_612_Haxorus.jpg
+R_613_Cubchoo.jpg
+R_614_Beartic.jpg
+R_617_Accelgor.jpg
+R_619_Mienfoo.jpg
+R_620_Mienshao.jpg
+R_622_Golett.jpg
+R_623_Golurk.jpg
+R_624_Pawniard.jpg
+R_625_Bisharp.jpg
+R_626_Bouffalant.jpg
+R_627_Rufflet.jpg
+R_628_Braviary.jpg
+R_629_Vullaby.jpg
+R_630_Mandibuzz.jpg
+R_631_Heatmor.jpg
+R_638_Cobalion.jpg
+R_639_Terrakion.jpg
+R_640_Virizion.jpg
+R_644_Zekrom.jpg
+R_646_Kyurem.jpg
+11/01/2024  18:21    <DIR>          thumbs
+T_004_Charmander.jpg
+T_005_Charmeleon.jpg
+T_006_Charizard.jpg
+T_008_Wartortle.jpg
+T_009_Blastoise.jpg
+T_647_Keldeo.jpg
+Y.jpg
+             148 archivos      3.631.554 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/fotos/thumbs
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+B_025_Pikachu.jpg
+D_000_1_Ash.jpg
+D_000_2_Iris.jpg
+D_000_3_Cilan.jpg
+D_000_4_Jessie.jpg
+D_000_5_James.jpg
+D_025_Pikachu.jpg
+D_052_Meowth.jpg
+D_152_Chikorita.jpg
+D_154_Meganium.jpg
+D_155_Cyndaquil.jpg
+D_157_Typhlosion.jpg
+D_158_Totodile.jpg
+D_160_Feraligatr.jpg
+D_202_Wobbuffet.jpg
+D_207_Gligar.jpg
+D_208_Sterlix.jpg
+D_208_Sterlix_2.jpg
+D_214_Heracross.jpg
+D_218_Slugma.jpg
+D_222_Corsola.jpg
+D_224_Octillery.jpg
+D_228_Houndour.jpg
+D_237_Hitmontop.jpg
+D_239_Elekid.jpg
+D_240_Magby.jpg
+D_246_Larvitar.jpg
+D_495_Snivy.jpg
+D_497_Serperior.jpg
+D_498_Tepig.jpg
+D_498_Tepig_2.jpg
+D_501_Oshawott.jpg
+D_501_Oshawott_2.jpg
+D_503_Samurott.jpg
+D_504_Patrat.jpg
+D_505_Watchog.jpg
+D_511_Pansage.jpg
+D_513_Pansear.jpg
+D_515_Panpour.jpg
+D_517_Munna.jpg
+D_518_Musharna.jpg
+D_519_Pidove.jpg
+D_524_Roggenrola.jpg
+D_527_Woobat.jpg
+D_529_Drillbur.jpg
+D_540_Sewaddle.jpg
+D_541_Swadloon.jpg
+D_551_Sandile.jpg
+D_554_Darumaka.jpg
+D_557_Dwebble.jpg
+D_559_Scraggy.jpg
+D_568_Trubbish.jpg
+D_570_Zorua.jpg
+D_571_Zoroark.jpg
+D_572_Minccino.jpg
+D_587_Emolga.jpg
+D_592_Frillish.jpg
+D_594_Alomomola.jpg
+D_596_Galvantula.jpg
+D_599_Klink.jpg
+D_610_Axew.jpg
+D_643_Reshiram.jpg
+D_643_Reshiram_Fuego.jpg
+D_643_Reshiram_G.jpg
+D_644_Zekrom.jpg
+D_644_Zekrom_G.jpg
+D_644_Zekrom_P.jpg
+F_383_Groudon.jpg
+F_499_Pignite.jpg
+F_587_Emolga.jpg
+R_077_Ponyta.jpg
+R_156_Quilava.jpg
+R_494_Victini.jpg
+R_496_Servine.jpg
+R_501_Oshawott.jpg
+R_502_Dewott.jpg
+R_503_Samurott.jpg
+R_505_Watchog.jpg
+R_507_Herdier.jpg
+R_508_Stoutland.jpg
+R_509_Purrloin.jpg
+R_510_Liepard.jpg
+R_511_Pansage.jpg
+R_512_Simisage.jpg
+R_513_Pansear.jpg
+R_515_Panpour.jpg
+R_516_Simipour.jpg
+R_517_Munna.jpg
+R_518_Musharna.jpg
+R_519_Pidove.jpg
+R_520_Tranquill.jpg
+R_526_Gigalith.jpg
+R_527_Woobat.jpg
+R_530_Excadrill.jpg
+R_531_Audino.jpg
+R_532_Timburr.jpg
+R_533_Gurdurr.jpg
+R_534_Conkeldurr.jpg
+R_537_Seismitoad.jpg
+R_538_Throh.jpg
+R_543_Venipede.jpg
+R_545_Scolipede.jpg
+R_546_Cottonee.jpg
+R_551_Sandile.jpg
+R_554_Darumaka.jpg
+R_555_Darmanitan.jpg
+R_560_Scrafty.jpg
+R_562_Yamask.jpg
+R_566_Archen.jpg
+R_573_Cinccino.jpg
+R_574_Gothita.jpg
+R_575_Gothorita.jpg
+R_576_Gothitelle.jpg
+R_580_Ducklett.jpg
+R_581_Swanna.jpg
+R_585_Deerling.jpg
+R_586_Sawsbuck.jpg
+R_589_Escavalier.jpg
+R_595_Joltik.jpg
+R_596_Galvantula.jpg
+R_612_Haxorus.jpg
+R_613_Cubchoo.jpg
+R_614_Beartic.jpg
+R_617_Accelgor.jpg
+R_619_Mienfoo.jpg
+R_620_Mienshao.jpg
+R_622_Golett.jpg
+R_623_Golurk.jpg
+R_624_Pawniard.jpg
+R_625_Bisharp.jpg
+R_626_Bouffalant.jpg
+R_627_Rufflet.jpg
+R_628_Braviary.jpg
+R_629_Vullaby.jpg
+R_630_Mandibuzz.jpg
+R_631_Heatmor.jpg
+R_638_Cobalion.jpg
+R_639_Terrakion.jpg
+R_640_Virizion.jpg
+R_644_Zekrom.jpg
+R_646_Kyurem.jpg
+T_004_Charmander.jpg
+T_005_Charmeleon.jpg
+T_006_Charizard.jpg
+T_008_Wartortle.jpg
+T_009_Blastoise.jpg
+T_647_Keldeo.jpg
+Y.jpg
+             148 archivos      1.208.357 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/Go
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+abomasnow.jpg
+cyther.jpg
+darkai.jpg
+jirachi.jpg
+meowstic.jpg
+pichu.jpg
+scatterbug.jpg
+taloflame.jpg
+zangoose.jpg
+               9 archivos      1.291.429 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/HappyMeal
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/MP
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+MP_XXX_Nombre001.jpg
+MP_XXX_Nombre002.jpg
+MP_XXX_Nombre003.jpg
+MP_XXX_Nombre004.jpg
+MP_XXX_Nombre005.jpg
+MP_XXX_Nombre006.jpg
+MP_XXX_Nombre007.jpg
+MP_XXX_Nombre008.jpg
+MP_XXX_Nombre009.jpg
+MP_XXX_Nombre010.jpg
+MP_XXX_Nombre011.jpg
+MP_XXX_Nombre012.jpg
+MP_XXX_Nombre013.jpg
+MP_XXX_Nombre014.jpg
+MP_XXX_Nombre015.jpg
+MP_XXX_Nombre016.jpg
+MP_XXX_Nombre017.jpg
+MP_XXX_Nombre018.jpg
+MP_XXX_Nombre019.jpg
+MP_XXX_Nombre020.jpg
+MP_XXX_Nombre021.jpg
+MP_XXX_Nombre022.jpg
+MP_XXX_Nombre023.jpg
+MP_XXX_Nombre024.jpg
+MP_XXX_Nombre025.jpg
+MP_XXX_Nombre026.jpg
+MP_XXX_Nombre027.jpg
+MP_XXX_Nombre028.jpg
+MP_XXX_Nombre029.jpg
+MP_XXX_Nombre030.jpg
+MP_XXX_Nombre031.jpg
+MP_XXX_Nombre032.jpg
+MP_XXX_Nombre033.jpg
+MP_XXX_Nombre034.jpg
+MP_XXX_Nombre035.jpg
+MP_XXX_Nombre036.jpg
+MP_XXX_Nombre037.jpg
+MP_XXX_Nombre038.jpg
+MP_XXX_Nombre039.jpg
+MP_XXX_Nombre040.jpg
+MP_XXX_Nombre041.jpg
+MP_XXX_Nombre042.jpg
+MP_XXX_Nombre043.jpg
+MP_XXX_Nombre044.jpg
+MP_XXX_Nombre045.jpg
+MP_XXX_Nombre046.jpg
+MP_XXX_Nombre047.jpg
+MP_XXX_Nombre048.jpg
+MP_XXX_Nombre049.jpg
+MP_XXX_Nombre050.jpg
+MP_XXX_Nombre051.jpg
+MP_XXX_Nombre052.jpg
+MP_XXX_Nombre053.jpg
+MP_XXX_Nombre054.jpg
+MP_XXX_Nombre055.jpg
+MP_XXX_Nombre056.jpg
+MP_XXX_Nombre057.jpg
+MP_XXX_Nombre058.jpg
+MP_XXX_Nombre059.jpg
+MP_XXX_Nombre060.jpg
+MP_XXX_Nombre061.jpg
+MP_XXX_Nombre062.jpg
+MP_XXX_Nombre063.jpg
+MP_XXX_Nombre064.jpg
+MP_XXX_Nombre065.jpg
+MP_XXX_Nombre066.jpg
+MP_XXX_Nombre067.jpg
+MP_XXX_Nombre068.jpg
+MP_XXX_Nombre069.jpg
+MP_XXX_Nombre070.jpg
+MP_XXX_Nombre071.jpg
+MP_XXX_Nombre072.jpg
+MP_XXX_Nombre073.jpg
+MP_XXX_Nombre074.jpg
+MP_XXX_Nombre075.jpg
+MP_XXX_Nombre076.jpg
+MP_XXX_Nombre077.jpg
+MP_XXX_Nombre078.jpg
+MP_XXX_Nombre079.jpg
+MP_XXX_Nombre080.jpg
+MP_XXX_Nombre081.jpg
+MP_XXX_Nombre082.jpg
+MP_XXX_Nombre083.jpg
+MP_XXX_Nombre084.jpg
+MP_XXX_Nombre085.jpg
+MP_XXX_Nombre086.jpg
+MP_XXX_Nombre087.jpg
+MP_XXX_Nombre088.jpg
+MP_XXX_Nombre089.jpg
+MP_XXX_Nombre090.jpg
+MP_XXX_Nombre091.jpg
+MP_XXX_Nombre092.jpg
+MP_XXX_Nombre093.jpg
+MP_XXX_Nombre094.jpg
+MP_XXX_Nombre095.jpg
+MP_XXX_Nombre096.jpg
+MP_XXX_Nombre097.jpg
+MP_XXX_Nombre098.jpg
+MP_XXX_Nombre099.jpg
+MP_XXX_Nombre100.jpg
+MP_XXX_Nombre101.jpg
+MP_XXX_Nombre102.jpg
+MP_XXX_Nombre103.jpg
+MP_XXX_Nombre104.jpg
+MP_XXX_Nombre105.jpg
+MP_XXX_Nombre106.jpg
+MP_XXX_Nombre107.jpg
+MP_XXX_Nombre108.jpg
+MP_XXX_Nombre109.jpg
+MP_XXX_Nombre110.jpg
+MP_XXX_Nombre111.jpg
+MP_XXX_Nombre112.jpg
+MP_XXX_Nombre113.jpg
+MP_XXX_Nombre114.jpg
+MP_XXX_Nombre115.jpg
+MP_XXX_Nombre116.jpg
+MP_XXX_Nombre117.jpg
+MP_XXX_Nombre118.jpg
+MP_XXX_Nombre119.jpg
+MP_XXX_Nombre120.jpg
+MP_XXX_Nombre121.jpg
+MP_XXX_Nombre122.jpg
+MP_XXX_Nombre123.jpg
+MP_XXX_Nombre124.jpg
+MP_XXX_Nombre125.jpg
+MP_XXX_Nombre126.jpg
+MP_XXX_Nombre127.jpg
+MP_XXX_Nombre128.jpg
+MP_XXX_Nombre129.jpg
+MP_XXX_Nombre130.jpg
+MP_XXX_Nombre131.jpg
+MP_XXX_Nombre132.jpg
+MP_XXX_Nombre133.jpg
+MP_XXX_Nombre134.jpg
+MP_XXX_Nombre135.jpg
+MP_XXX_Nombre136.jpg
+MP_XXX_Nombre137.jpg
+MP_XXX_Nombre138.jpg
+MP_XXX_Nombre139.jpg
+MP_XXX_Nombre140.jpg
+MP_XXX_Nombre141.jpg
+MP_XXX_Nombre142.jpg
+MP_XXX_Nombre143.jpg
+MP_XXX_Nombre144.jpg
+MP_XXX_Nombre145.jpg
+             145 archivos  1.039.475.789 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          cartas
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB/cartas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+099.jpg
+100.jpg
+101.jpg
+102.jpg
+103.jpg
+104.jpg
+105.jpg
+106.jpg
+107.jpg
+108.jpg
+109.jpg
+110.jpg
+111.jpg
+112.jpg
+113.jpg
+114.jpg
+115.jpg
+             115 archivos      4.323.299 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB_DM
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          cartas
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB_DM/cartas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+099.jpg
+100.jpg
+101.jpg
+102.jpg
+103.jpg
+104.jpg
+105.jpg
+106.jpg
+107.jpg
+108.jpg
+109.jpg
+110.jpg
+111.jpg
+112.jpg
+113.jpg
+114.jpg
+115.jpg
+116.jpg
+117.jpg
+118.jpg
+119.jpg
+120.jpg
+121.jpg
+122.jpg
+123.jpg
+124.jpg
+             124 archivos      8.000.284 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB_FE
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          cartas
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB_FE/cartas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+              98 archivos      4.118.277 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB_NV
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          cartas
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB_NV/cartas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+099.jpg
+100.jpg
+101.jpg
+             101 archivos      4.010.796 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB_PD
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          cartas
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Pokemon/NB_PD/cartas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+001.jpg
+002.jpg
+003.jpg
+004.jpg
+005.jpg
+006.jpg
+007.jpg
+008.jpg
+009.jpg
+010.jpg
+011.jpg
+012.jpg
+013.jpg
+014.jpg
+015.jpg
+016.jpg
+017.jpg
+018.jpg
+019.jpg
+020.jpg
+021.jpg
+022.jpg
+023.jpg
+024.jpg
+025.jpg
+026.jpg
+027.jpg
+028.jpg
+029.jpg
+030.jpg
+031.jpg
+032.jpg
+033.jpg
+034.jpg
+035.jpg
+036.jpg
+037.jpg
+038.jpg
+039.jpg
+040.jpg
+041.jpg
+042.jpg
+043.jpg
+044.jpg
+045.jpg
+046.jpg
+047.jpg
+048.jpg
+049.jpg
+050.jpg
+051.jpg
+052.jpg
+053.jpg
+054.jpg
+055.jpg
+056.jpg
+057.jpg
+058.jpg
+059.jpg
+060.jpg
+061.jpg
+062.jpg
+063.jpg
+064.jpg
+065.jpg
+066.jpg
+067.jpg
+068.jpg
+069.jpg
+070.jpg
+071.jpg
+072.jpg
+073.jpg
+074.jpg
+075.jpg
+076.jpg
+077.jpg
+078.jpg
+079.jpg
+080.jpg
+081.jpg
+082.jpg
+083.jpg
+084.jpg
+085.jpg
+086.jpg
+087.jpg
+088.jpg
+089.jpg
+090.jpg
+091.jpg
+092.jpg
+093.jpg
+094.jpg
+095.jpg
+096.jpg
+097.jpg
+098.jpg
+099.jpg
+100.jpg
+101.jpg
+102.jpg
+103.jpg
+             103 archivos      3.997.025 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Predators
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:21    <DIR>          cartas
+11/01/2024  18:21    <DIR>          fotos
+x_cole.jpg
+               1 archivos         63.647 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Predators/cartas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+48.jpg
+49.jpg
+50.jpg
+51.jpg
+52.jpg
+53.jpg
+54.jpg
+55.jpg
+56.jpg
+57.jpg
+58.jpg
+59.jpg
+60.jpg
+61.jpg
+62.jpg
+63.jpg
+64.jpg
+65.jpg
+66.jpg
+67.jpg
+68.jpg
+69.jpg
+70.jpg
+71.jpg
+72.jpg
+73.jpg
+74.jpg
+75.jpg
+76.jpg
+77.jpg
+78.jpg
+79.jpg
+80.jpg
+11/01/2024  18:21    <DIR>          nuevas
+              80 archivos      3.831.700 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Predators/cartas/nuevas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+20.jpg
+38.jpg
+75.jpg
+               3 archivos        149.521 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Predators/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+05plata.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+38.jpg
+75.jpg
+              28 archivos      1.213.018 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Stilton
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+11/01/2024  18:21    <DIR>          libros
+StiltonNoticias1.jpg
+StiltonNoticias2.jpg
+StiltonNoticias3.jpg
+x_cole.jpg
+               4 archivos         56.815 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Stilton/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+              30 archivos      1.412.061 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Stilton/libros
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+11/01/2024  18:21    <DIR>          portadas
+               0 archivos              0 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Stilton/libros/portadas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01.jpg
+02.jpg
+03.jpg
+04.jpg
+05.jpg
+06.jpg
+07.jpg
+08.jpg
+09.jpg
+10.jpg
+11.jpg
+12.jpg
+13.jpg
+14.jpg
+15.jpg
+16.jpg
+17.jpg
+18.jpg
+19.jpg
+20.jpg
+21.jpg
+22.jpg
+23.jpg
+24.jpg
+25.jpg
+26.jpg
+27.jpg
+28.jpg
+29.jpg
+30.jpg
+31.jpg
+32.jpg
+33.jpg
+34.jpg
+35.jpg
+36.jpg
+37.jpg
+38.jpg
+39.jpg
+40.jpg
+41.jpg
+42.jpg
+43.jpg
+44.jpg
+45.jpg
+46.jpg
+47.jpg
+              47 archivos      1.619.808 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Toystory3
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:21    <DIR>          fotos
+x_cole.jpg
+x_logo.jpg
+x_toystory3_mattel.jpg
+x_toystory3_mattel2.jpg
+x_toystory3_mattel3.jpg
+               5 archivos         87.721 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Toystory3/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+bebote.jpg
+bookworm.jpg
+buzzlightyear.jpg
+buzzlightyearalto.jpg
+buzzlightyearataca.jpg
+buzzlightyearconalas.jpg
+buzzlightyearllamando.jpg
+extraterrestre.jpg
+hamm.jpg
+jessie.jpg
+lenny.jpg
+lotox.jpg
+perdigon.jpg
+rex.jpg
+rex_mattel.jpg
+slinkydog.jpg
+Sparks.jpg
+stretch.jpg
+woody.jpg
+woody_mattel.jpg
+              20 archivos        457.117 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Wikkeez
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+538584105.jpg
+11/01/2024  18:21    <DIR>          StarWars
+               1 archivos         65.159 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Wikkeez/StarWars
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+01_Yoda.jpg
+02_C3PO.jpg
+03_JabbaTheHutt.jpg
+04_ImperialRoyalGuard.jpg
+05_BobaFett.jpg
+06_R2D2.jpg
+07_DarthVader.jpg
+08_GeneralGrievous.jpg
+09_Emperor.jpg
+10_ScoutTrooper.jpg
+11_LandoCalrissian.jpg
+12_StrormTrooper.jpg
+13_DarthMaul.jpg
+14_Wicket.jpg
+15_TieFighterPilot.jpg
+16_Chewbacca.jpg
+17_HanSolo.jpg
+18_ObiWanKenobi.jpg
+19_LukeSkywalker.jpg
+20_PrincesaLeia.jpg
+WikkeezFlowpackStarwars.jpg
+Wikkeez_Cazalo.jpg
+Wikkeez_CirculoLoco.jpg
+Wikkeez_Enlamira.jpg
+Wikkeez_Salto.jpg
+              25 archivos      1.482.966 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Xenox
+
+11/01/2024  18:21    <DIR>          .
+14/01/2024  13:45    <DIR>          ..
+11/01/2024  18:21    <DIR>          cartas
+11/01/2024  18:21    <DIR>          fotos
+x_cole.jpg
+               1 archivos         46.372 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Xenox/cartas
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+alfa_reixx_delante.jpg
+alfa_reixx_detras.jpg
+ankraa_delante.jpg
+ankraa_detras.jpg
+asaurix_delante.jpg
+asaurix_detras.jpg
+bruntox_delante.jpg
+bruntox_detras.jpg
+gaxxip_delante.jpg
+gaxxip_detras.jpg
+haikoo_delante.jpg
+haikoo_detras.jpg
+hinkeel_delante.jpg
+hinkeel_detras.jpg
+kapibixx_delante.jpg
+kapibixx_detras.jpg
+khan_snahl_delante.jpg
+khan_snahl_detras.jpg
+klatoo_delante.jpg
+klatoo_detras.jpg
+kloota_delante.jpg
+kloota_detras.jpg
+konixx_delante.jpg
+konixx_detras.jpg
+lebrixx_delante.jpg
+lebrixx_detras.jpg
+lord_Maak_delante.jpg
+lord_Maak_detras.jpg
+marnikoo_delante.jpg
+marnikoo_detras.jpg
+mixxia_delante.jpg
+mixxia_detras.jpg
+mixxio_delante.jpg
+mixxio_detras.jpg
+onexxi_delante.jpg
+onexxi_detras.jpg
+pakiax_delante.jpg
+pakiax_detras.jpg
+rex_tyrex_delante.jpg
+rex_tyrex_detras.jpg
+saurox_delante.jpg
+saurox_detras.jpg
+sbohtul_delante.jpg
+sbohtul_detras.jpg
+sidahl_delante.jpg
+sidahl_detras.jpg
+sohliahl_delante.jpg
+sohliahl_detras.jpg
+sourax_delante.jpg
+sourax_detras.jpg
+stahli_delante.jpg
+stahli_detras.jpg
+stohpul_delante.jpg
+stohpul_detras.jpg
+strahl_delante.jpg
+strahl_detras.jpg
+supril_delante.jpg
+supril_detras.jpg
+tedlux_delante.jpg
+tedlux_detras.jpg
+verex_delante.jpg
+verex_detras.jpg
+ziboork_delante.jpg
+ziboork_detras.jpg
+              64 archivos      9.557.336 bytes
+
+ Directorio de f:/_Programacion/__SmarterASPNET/Wegmuller/Wegmuller/wwwroot/Images/Coles/Xenox/fotos
+
+11/01/2024  18:21    <DIR>          .
+11/01/2024  18:21    <DIR>          ..
+alfa_reixx.jpg
+ankraa.jpg
+asaurix.jpg
+bruntox.jpg
+gaxxip.jpg
+haikoo.jpg
+hinkeel.jpg
+kapibixx.jpg
+khan_snahl.jpg
+klatoo.jpg
+kloota.jpg
+konixx.jpg
+lebrixx.jpg
+lord_maak.jpg
+Marnikoo.jpg
+mixxia.jpg
+mixxio.jpg
+onexxi.jpg
+pakiax.jpg
+papel.jpg
+piedra.jpg
+rex_tyrex.jpg
+saurox.jpg
+sbohtul.jpg
+sidahl.jpg
+sohliahl.jpg
+sourax.jpg
+stahli.jpg
+stohpul.jpg
+strahl.jpg
+supril.jpg
+tedlux.jpg
+tijera.jpg
+verex.jpg
+ziboork.jpg
+              35 archivos        955.364 bytes
+
+     Total de archivos en la lista:
+            7611 archivos  1.709.247.562 bytes
+             818 dirs  2.949.482.377.216 bytes libres

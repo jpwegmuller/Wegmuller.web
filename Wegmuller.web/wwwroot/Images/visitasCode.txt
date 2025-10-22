@@ -1,0 +1,73 @@
+Para mantener un contador de visitas por página en archivos de texto, puedes modificar el servicio PageVisitCounterService para escribir y leer el número de visitas desde archivos de texto específicos para cada página. Aquí te muestro cómo podrías hacerlo:
+
+Modificar la clase PageVisitCounterService para escribir y leer desde archivos de texto:
+
+using System.IO;
+using System.Threading.Tasks;
+
+namespace Wegmuller.Models
+{
+    public class PageVisitCounterService : IPageVisitCounterService
+    {
+        public Task<int> GetVisitCountAsync(string pageName)
+        {
+            string filePath = $"{pageName}Visitors.txt";
+            if (!File.Exists(filePath))
+            {
+                return Task.FromResult(0); // Si el archivo no existe, el contador de visitas es 0
+            }
+
+            string content = File.ReadAllText(filePath);
+            int visitCount;
+            if (int.TryParse(content, out visitCount))
+            {
+                return Task.FromResult(visitCount);
+            }
+            else
+            {
+                return Task.FromResult(0); // Si no se puede convertir a entero, el contador de visitas es 0
+            }
+        }
+
+        public async Task IncrementCountAsync(string pageName)
+        {
+            string filePath = $"{pageName}Visitors.txt";
+            int visitCount = await GetVisitCountAsync(pageName);
+            visitCount++;
+            await File.WriteAllTextAsync(filePath, visitCount.ToString());
+        }
+    }
+}
+
+Modificar los métodos OnGet de cada modelo para utilizar el servicio PageVisitCounterService:
+IndexModel.cshtml.cs:
+
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using Wegmuller.Models;
+using System.Threading.Tasks;
+
+namespace Wegmuller.Pages
+{
+    public class IndexModel : PageModel
+    {
+        private readonly IPageVisitCounterService _pageVisitCounterService;
+
+        public IndexModel(IPageVisitCounterService pageVisitCounterService)
+        {
+            _pageVisitCounterService = pageVisitCounterService;
+        }
+
+        public async Task OnGet()
+        {
+            await _pageVisitCounterService.IncrementCountAsync("Index");
+        }
+    }
+}
+
+ContactoModel.cshtml.cs y MusicaModel.cshtml.cs seguirían un enfoque similar.
+
+Con estos cambios, se crearán archivos de texto separados para cada página (IndexVisitors.txt, ContactoVisitors.txt, etc.) donde se almacenará el contador de visitas correspondiente. Cada vez que se acceda a una página, el contador de visitas para esa página se incrementará y se actualizará en el archivo de texto correspondiente.
+
+
+
+
